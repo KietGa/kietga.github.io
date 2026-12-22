@@ -41,7 +41,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/Yatzy/Screenshot 12-04-2026 173756.png"],
     links: {
-      download: "https://kiga-studio.itch.io/yatzy?secret=yHVhzbwqVjOXCDPRrMrEMOqsVk",
+      download: "https://kiga-studio.itch.io/yatzy",
     },
   },
   {
@@ -52,7 +52,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/Drop To 4/Screenshot 09-04-2026 193833.png"],
     links: {
-      download: "https://kiga-studio.itch.io/drop-to-4?secret=q1tXmqYB3h2Z1UxqQJiVMHzBtAk",
+      download: "https://kiga-studio.itch.io/drop-to-4",
     },
   },
   {
@@ -63,8 +63,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/Fish Match/Screenshot 08-04-2026 104910.png"],
     links: {
-      download: "https://kiga-studio.itch.io/fish-match?secret=rmEYyTA2vpFK6NYp0i61LHGvrGk",
-      play: "https://kiga-studio.itch.io/fish-match-web?secret=tzXzSCbRjvQX3ikKtkqLzGpbgpg",
+      download: "https://kiga-studio.itch.io/fish-match",
+      play: "https://kiga-studio.itch.io/fish-match-web",
     },
   },
   {
@@ -75,8 +75,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/SudokuK/Screenshot 07-04-2026 111959.png"],
     links: {
-      download: "https://kiga-studio.itch.io/sudoku-k?secret=aAybKzLehuHUKhfdKQppw9Zt34",
-      play: "https://kiga-studio.itch.io/sudoku-k-web?secret=q4M51ShyWzaquW3JDYBYd0gws",
+      download: "https://kiga-studio.itch.io/sudoku-k",
+      play: "https://kiga-studio.itch.io/sudoku-k-web",
     },
   },
   {
@@ -87,7 +87,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/canhit/Screenshot 06-04-2026 102901.png"],
     links: {
-      download: "https://kiga-studio.itch.io/can-hit?secret=6VyMP3nZGQvOeiafEikcDe0zfn0",
+      download: "https://kiga-studio.itch.io/can-hit",
       apk: "download/Can Hit.apk",
     },
   },
@@ -99,7 +99,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/pipeconnect/Screenshot 05-04-2026 164101.png"],
     links: {
-      download: "https://kiga-studio.itch.io/pipe-connect?secret=vv7OqC6kZjgEHiZItvsSvkaAI",
+      download: "https://kiga-studio.itch.io/pipe-connect",
     },
   },
   {
@@ -110,8 +110,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/puzzlememory/Screenshot 04-04-2026 163910.png"],
     links: {
-      download: "https://kiga-studio.itch.io/memory-puzzle?secret=0s7pK1ZnEAVMG5JwYtXoUjc64",
-      play: "https://kiga-studio.itch.io/memory-puzzle-web?secret=2AgxTQiHYmBUcKpvDVGJwiZIew",
+      download: "https://kiga-studio.itch.io/memory-puzzle",
+      play: "https://kiga-studio.itch.io/memory-puzzle-web",
       apk: "download/Memory Puzzle.apk",
     },
   },
@@ -123,7 +123,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/wordle/Screenshot 04-04-2026 165032.png"],
     links: {
-      download: "https://kiga-studio.itch.io/wordle-k?secret=FN4bOOyAgZbA2PAyznVzQXUWRAw",
+      download: "https://kiga-studio.itch.io/wordle-k",
     },
   },
   {
@@ -134,8 +134,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/whackamole/Screenshot 04-04-2026 165129.png"],
     links: {
-      download: "https://kiga-studio.itch.io/whack-a-mole?secret=5jMlVNCBPYwEuxWwAZBT2FD58GY",
-      play: "https://kiga-studio.itch.io/whack-a-mole-web?secret=g2K1PpxmXx5ALNST8Gggoq1Fwow",
+      download: "https://kiga-studio.itch.io/whack-a-mole",
+      play: "https://kiga-studio.itch.io/whack-a-mole-web",
       apk: "download/Whack A Mole.apk",
     },
   },
@@ -147,7 +147,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/2048/Screenshot 04-04-2026 164607.png"],
     links: {
-      download: "https://kiga-studio.itch.io/2048-k?secret=kbFpALxcpWFEM6oCoc9IpSWcr8s",
+      download: "https://kiga-studio.itch.io/2048-k",
     },
   },
   {
@@ -158,7 +158,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/lualander/Screenshot 08-03-2026 162457.png"],
     links: {
-      download: "https://kiga-studio.itch.io/lua-lander?secret=3wBfHu7WODbZJ0eXyOqmFjkTo",
+      download: "https://kiga-studio.itch.io/lua-lander",
     },
   },
   {
@@ -170,7 +170,7 @@ window.KIGA_GAMES = [
     images: ["img/divineplay/Screenshot 05-03-2026 220439.png"],
     links: {
       apk: "download/Divine Play.apk",
-      download: "https://kiga-studio.itch.io/divine-play?secret=f9xg4jpTuS9PU74p619YlgEZeVw",
+      download: "https://kiga-studio.itch.io/divine-play",
     },
   },
   {
@@ -181,7 +181,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/pikachi/Screenshot 21-01-2026 115040.png"],
     links: {
-      download: "https://kiga-studio.itch.io/pikachi?secret=6d5PCpQpQmGAJmgMwyr1tfdXBHg",
+      download: "https://kiga-studio.itch.io/pikachi",
     },
   },
   {
@@ -192,8 +192,8 @@ window.KIGA_GAMES = [
     badge: "updated", featured: false,
     images: ["img/scoundrel/Screenshot 14-01-2026 211905.png"],
     links: {
-      download: "https://kiga-studio.itch.io/scoundrel?secret=xJBdXTk7nPHNcvyVNdyALSJ6HgE",
-      play: "https://kiga-studio.itch.io/scoundrel-web?secret=vMAkMgBmqQcfRzbZts4SzqQqan4",
+      download: "https://kiga-studio.itch.io/scoundrel",
+      play: "https://kiga-studio.itch.io/scoundrel-web",
       apk: "download/Scoundrel.apk",
     },
   },
@@ -205,7 +205,7 @@ window.KIGA_GAMES = [
     badge: "hot", featured: true,
     images: ["img/planet67/planet67.png"],
     links: {
-      download: "https://kiga-studio.itch.io/planet-67?secret=oVLTp0XDWcSiPpfs5XIcP64NGps",
+      download: "https://kiga-studio.itch.io/planet-67",
     },
   },
   {
@@ -216,7 +216,7 @@ window.KIGA_GAMES = [
     badge: "hot", featured: false,
     images: ["img/truykid2/Screenshot 08-12-2025 010635.png"],
     links: {
-      download: "https://kiga-studio.itch.io/truy-kid-20?secret=AJk3u8w5JXuyuCcuYq9NzANEfxY",
+      download: "https://kiga-studio.itch.io/truy-kid-20",
     },
   },
   {
@@ -227,7 +227,7 @@ window.KIGA_GAMES = [
     badge: "hot", featured: true,
     images: ["img/pixelsurvivor/Screenshot 06-12-2025 114152.png"],
     links: {
-      download: "https://kiga-studio.itch.io/pixel-suvivor?secret=8YMQV0I2HYk4lHyJGE1zIv6nsTs",
+      download: "https://kiga-studio.itch.io/pixel-suvivor",
     },
   },
   {
@@ -238,7 +238,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/knifethrown/Screenshot 01-12-2025 094644.png"],
     links: {
-      download: "https://kiga-studio.itch.io/knife-thrown?secret=erymD3NE5N3w6y2AUc0jBjOZ3bE",
+      download: "https://kiga-studio.itch.io/knife-thrown",
     },
   },
   {
@@ -249,7 +249,7 @@ window.KIGA_GAMES = [
     badge: "hot", featured: true,
     images: ["img/rhymix2/Screenshot 01-12-2025 001915.png"],
     links: {
-      download: "https://kiga-studio.itch.io/rhymix-2?secret=NxeJdJJKbhQvZf7AskmRPssA22w",
+      download: "https://kiga-studio.itch.io/rhymix-2",
       extra: [{"label": "Beatmap Store", "url": "https://drive.google.com/drive/folders/1-NZbivqyZd9kofeoUlI3VF4LGmA26q46dTplm1jwCGNzG4M3W8Eue-zIGCPPSx9J4GtLx1ML?usp=sharing"}],
     },
   },
@@ -261,7 +261,7 @@ window.KIGA_GAMES = [
     badge: "online", featured: false,
     images: ["img/kcaro2/Screenshot 17-11-2025 002839.png"],
     links: {
-      download: "https://kiga-studio.itch.io/kcaro-20?secret=8mt2534GFNoVI6JEUiJ1F2wX7UQ",
+      download: "https://kiga-studio.itch.io/kcaro-20",
     },
   },
   {
@@ -272,7 +272,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/XepHinh/Screenshot 13-11-2025 194234.png"],
     links: {
-      download: "https://kiga-studio.itch.io/xep-hinh?secret=NwrrJkZOfQipdSpCC95nhpLP8uE",
+      download: "https://kiga-studio.itch.io/xep-hinh",
     },
   },
   {
@@ -283,7 +283,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/Bombsweeper/Screenshot 13-11-2025 194901.png"],
     links: {
-      download: "https://kiga-studio.itch.io/bombsweeper?secret=s2b7p3v58UqFBb1V2btX283BE",
+      download: "https://kiga-studio.itch.io/bombsweeper",
     },
   },
   {
@@ -294,7 +294,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/FruitSlash/Screenshot 13-11-2025 194419.png"],
     links: {
-      download: "https://kiga-studio.itch.io/fruit-slash?secret=geuulykp1OdJwLF8LRpRYHERDGs",
+      download: "https://kiga-studio.itch.io/fruit-slash",
     },
   },
   {
@@ -305,7 +305,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/footcup/kiga.png"],
     links: {
-      download: "https://kiga-studio.itch.io/foot-cup?secret=2SCKgcg0RA2o7Z9BkJTs9p1b1wo",
+      download: "https://kiga-studio.itch.io/foot-cup",
     },
   },
   {
@@ -316,7 +316,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/VoicePengo/Screenshot 07-11-2025 174603.png"],
     links: {
-      download: "https://kiga-studio.itch.io/voice-pengo?secret=dRCyp6EI3H0cj445LP2bp31Sg8",
+      download: "https://kiga-studio.itch.io/voice-pengo",
     },
   },
   {
@@ -327,7 +327,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/Dropper/Screenshot 07-11-2025 174750.png"],
     links: {
-      download: "https://kiga-studio.itch.io/dropper?secret=ISoZPoWFqudL5alZwdqhSICgNA",
+      download: "https://kiga-studio.itch.io/dropper",
     },
   },
   {
@@ -338,7 +338,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/battleground/Screenshot 10-10-2025 225739.png"],
     links: {
-      download: "https://kiga-studio.itch.io/battleground?secret=IQWL7ImOSgyRHhNpQ8ds6T7azk",
+      download: "https://kiga-studio.itch.io/battleground",
     },
   },
   {
@@ -349,7 +349,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/highfight/Screenshot 06-10-2025 220308.png"],
     links: {
-      download: "https://kiga-studio.itch.io/high-fight?secret=lZ1TtLUXc8WegYqwYMG6lHlgtQ",
+      download: "https://kiga-studio.itch.io/high-fight",
     },
   },
   {
@@ -360,7 +360,7 @@ window.KIGA_GAMES = [
     badge: "hot", featured: false,
     images: ["img/folderexplore/folderexplore.png"],
     links: {
-      download: "https://kiga-studio.itch.io/folder-explore?secret=0zYkBeYqqf2sBXo6mGrKoNBg6o",
+      download: "https://kiga-studio.itch.io/folder-explore",
     },
   },
   {
@@ -371,7 +371,7 @@ window.KIGA_GAMES = [
     badge: "updated", featured: false,
     images: ["img/battlepercent2/Screenshot 17-08-2025 101844.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/battle-percent-30?secret=RfnJLMdzUwhciXSkT3dE9rE6hFQ",
+      download: "https://kiga-studio.itch.io/battle-percent-30",
       apk: "download/Battle Percent.apk",
     },
   },
@@ -383,7 +383,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/Jumper/Screenshot 18-05-2025 162444.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/jumper?secret=qnPO2uEdx8ypu1LVNhSBwyuuw",
+      download: "https://kiga-studio.itch.io/jumper",
     },
   },
   {
@@ -394,7 +394,7 @@ window.KIGA_GAMES = [
     badge: "online", featured: false,
     images: ["img/Bomber/Screenshot 05-05-2025 082651.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/bomber?secret=7uZ6pINXVhqUR8ZEiNqVPToyuo",
+      download: "https://kiga-studio.itch.io/bomber",
     },
   },
   {
@@ -405,7 +405,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/DarkSpace/Screenshot 02-05-2025 203432.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/dark-space?secret=6EvR6InjAkyrfV1p5lNhvKxdfo",
+      download: "https://kiga-studio.itch.io/dark-space",
     },
   },
   {
@@ -416,7 +416,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/gameoflife/Screenshot 02-05-2025 203225.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/conways-game-of-life-k?secret=0Q6laY4I0XVNz127AN7rwmNl8HI",
+      download: "https://kiga-studio.itch.io/conways-game-of-life-k",
     },
   },
   {
@@ -427,7 +427,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/Aim Fire/Screenshot 28-04-2025 001209.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/aim-fire?secret=fanAm8gKff8gTWUufzqtUGRyE",
+      download: "https://kiga-studio.itch.io/aim-fire",
     },
   },
   {
@@ -438,7 +438,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/chopper/Screenshot 20-04-2025 153045.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/chopper?secret=iiBiezGVJ6IC4M4uZbLURoNQvoU",
+      download: "https://kiga-studio.itch.io/chopper",
       apk: "download/Chopper.apk",
     },
   },
@@ -461,7 +461,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/spacequest/Screenshot 02-04-2025 001349.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/space-quest?secret=rffAWdpYMt1umNf6uBIkgLtjP5M",
+      download: "https://kiga-studio.itch.io/space-quest",
     },
   },
   {
@@ -472,7 +472,7 @@ window.KIGA_GAMES = [
     badge: "hot", featured: true,
     images: ["img/kabide/Screenshot 09-03-2025 212004.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/kabide?secret=Le4thvvo4sKD29e58wg3m585Z4",
+      download: "https://kiga-studio.itch.io/kabide",
       apk: "download/Kabide.apk",
       extra: [{"label": "Mod Store", "url": "https://drive.google.com/drive/folders/1CJrhQu6CBnqgdmilLsx-3UgiyTVMuNabhRoidbGH_sSJscoyVRsltVmiLu5X65eJy9_SSzbR?usp=sharing"}],
     },
@@ -485,7 +485,7 @@ window.KIGA_GAMES = [
     badge: "online", featured: false,
     images: ["img/epicbrawl/Screenshot 27-01-2025 165717.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/epic-brawl?secret=bQEjF3BDJcbYIB7CF9OzmjagY",
+      download: "https://kiga-studio.itch.io/epic-brawl",
     },
   },
   {
@@ -496,7 +496,7 @@ window.KIGA_GAMES = [
     badge: "online", featured: false,
     images: ["img/whoisfaker/Screenshot 16-01-2025 203823.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/who-is-faker?secret=JBbwF20dS8tZEpB4AYRxxBqNsAo",
+      download: "https://kiga-studio.itch.io/who-is-faker",
     },
   },
   {
@@ -512,7 +512,7 @@ window.KIGA_GAMES = [
       "img/kitchenchaos/Screenshot 09-09-2024 075438.jpg",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/kitchen-crew?secret=CD5HZgsTvt1HMJSF1YMi2M1ALMk",
+      download: "https://kiga-studio.itch.io/kitchen-crew",
     },
   },
   {
@@ -523,7 +523,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/signal/Screenshot 19-12-2024 203102.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/signal?secret=ehdM6taF1z1FQkg7rO9QGefChuo",
+      download: "https://kiga-studio.itch.io/signal",
       extra: [{"label": "Genshin Skin", "url": "download/Genshin.signalskin"}],
     },
   },
@@ -535,7 +535,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/wordsattack/Screenshot 14-12-2024 162515.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/words-attack?secret=EkExVcDXhjjYVeHvBS7oEQ5KaE",
+      download: "https://kiga-studio.itch.io/words-attack",
     },
   },
   {
@@ -546,7 +546,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/waifudefense/Screenshot 09-12-2024 224609.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/waifu-defense?secret=O3NEpHVkt6FtmK1VS9tEfC1aZ8",
+      download: "https://kiga-studio.itch.io/waifu-defense",
     },
   },
   {
@@ -557,7 +557,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/passtheway/Screenshot 07-12-2024 214202.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/pass-the-way?secret=g4hA47pycJ4xhsgZrJRkfg1HlIY",
+      download: "https://kiga-studio.itch.io/pass-the-way",
       apk: "download/Pass The Way.apk",
     },
   },
@@ -569,7 +569,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/nottennistime/Screenshot 06-12-2024 113020.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/not-tennis-time?secret=KYpV5fG5PjGVnsFTA4mhjnH4",
+      download: "https://kiga-studio.itch.io/not-tennis-time",
     },
   },
   {
@@ -580,8 +580,8 @@ window.KIGA_GAMES = [
     badge: "updated", featured: false,
     images: ["img/onenightatplutolab/Screenshot 01-12-2024 105507.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/one-night-at-pluto-lab?secret=GcmnnQlrPlZCgEFRtE7OWw7yJE",
-      play: "https://kiga-studio.itch.io/one-night-at-pluto-lab-web?secret=NdkjK8FNgZTvBNMUarBbez0MJQ",
+      download: "https://kiga-studio.itch.io/one-night-at-pluto-lab",
+      play: "https://kiga-studio.itch.io/one-night-at-pluto-lab-web",
     },
   },
   {
@@ -603,7 +603,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/redandblue/bKwaDZ.png"],
     links: {
-      download: "https://kiga-studio.itch.io/red-blue?secret=3dpMekGGLocO7gix5JPdnudRHI",
+      download: "https://kiga-studio.itch.io/red-blue",
     },
   },
   {
@@ -614,7 +614,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/panicpictures/462568105_1625317988058233_5191426092903613004_n.png"],
     links: {
-      download: "https://kiga-studio.itch.io/panic-putures?secret=r0TKI7eC3LxEWXJzhOU4auOBgvk",
+      download: "https://kiga-studio.itch.io/panic-putures",
     },
   },
   {
@@ -625,7 +625,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/gtm/Screenshot 16-11-2024 105010.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/grand-thief-manual?secret=wi8uIchmwFkTruyz2VbXt9RTh4",
+      download: "https://kiga-studio.itch.io/grand-thief-manual",
     },
   },
   {
@@ -636,7 +636,7 @@ window.KIGA_GAMES = [
     badge: "online", featured: false,
     images: ["img/rareracing/Screenshot 09-11-2024 102916.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/rare?secret=PFDtJCQQ4dXhSlOk0EDcKMA4o20",
+      download: "https://kiga-studio.itch.io/rare",
     },
   },
   {
@@ -647,7 +647,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/spikefall/Screenshot 06-10-2024 085829.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/spikefall?secret=QNudGgmsrOxnJAlj8Bn4NKyYf2A",
+      download: "https://kiga-studio.itch.io/spikefall",
       apk: "download/Spikefall.apk",
     },
   },
@@ -659,7 +659,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/chessk/Screenshot 06-10-2024 084503.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/chess-k?secret=JXcYMN9mzhDTMfSMhrJT0OEIpQ",
+      download: "https://kiga-studio.itch.io/chess-k",
     },
   },
   {
@@ -670,7 +670,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/dontstop/Screenshot 02-10-2024 174104.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/dont-stop?secret=Ug9tLZZ9RyFDolPJHfuSvsdKbfQ",
+      download: "https://kiga-studio.itch.io/dont-stop",
     },
   },
   {
@@ -707,7 +707,7 @@ window.KIGA_GAMES = [
       "img/chigybird/Screenshot 09-09-2024 190141.jpg",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/chigy-birds?secret=H5M2VHhqTldyFP1PixBnoziWOck",
+      download: "https://kiga-studio.itch.io/chigy-birds",
     },
   },
   {
@@ -722,7 +722,7 @@ window.KIGA_GAMES = [
       "img/hiddenblock/Screenshot 09-09-2024 181004.jpg",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/hidden-block?secret=wFNZ5mzdJfPZ9U6TusqOMsQ6d7E",
+      download: "https://kiga-studio.itch.io/hidden-block",
       apk: "download/Hidden Block.apk",
     },
   },
@@ -734,8 +734,8 @@ window.KIGA_GAMES = [
     badge: "updated", featured: false,
     images: ["img/soloshooting/Screenshot 08-09-2024 215016.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/solo-shooting?secret=y1W1iWnmzzMaTGb7W12uf4ozQ4",
-      play: "https://kiga-studio.itch.io/solo-shooting-web?secret=7YC0PwofQVjnk980AoMnrP7eQ",
+      download: "https://kiga-studio.itch.io/solo-shooting",
+      play: "https://kiga-studio.itch.io/solo-shooting-web",
       apk: "download/Solo Shooting.apk",
     },
   },
@@ -747,7 +747,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/tootherside/Screenshot 03-08-2024 184753.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/to-other-side?secret=SMQqMeJ9Xd16sl52AWEK3SJehTw",
+      download: "https://kiga-studio.itch.io/to-other-side",
     },
   },
   {
@@ -758,8 +758,8 @@ window.KIGA_GAMES = [
     badge: "updated", featured: false,
     images: ["img/soliderz/Screenshot 17-06-2024 230349.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/solider-z?secret=9wZUiN8IiJOYxPQFWKyrWKDX5A",
-      play: "https://kiga-studio.itch.io/solider-z-web?secret=egIrjphdP0s7pDTktzWVKTWg0",
+      download: "https://kiga-studio.itch.io/solider-z",
+      play: "https://kiga-studio.itch.io/solider-z-web",
     },
   },
   {
@@ -775,8 +775,8 @@ window.KIGA_GAMES = [
       "img/spacespector/Screenshot 09-09-2024 075727.jpg",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/space-spector?secret=J4A0qnrmVtvs4Aq4hGn9Fho4Nk",
-      play: "https://kiga-studio.itch.io/space-spector-web?secret=UPgG2XaKDgXYX2nFOHvvJf6Vgig",
+      download: "https://kiga-studio.itch.io/space-spector",
+      play: "https://kiga-studio.itch.io/space-spector-web",
     },
   },
   {
@@ -790,7 +790,7 @@ window.KIGA_GAMES = [
       "img/maicap/Screenshot 09-09-2024 193410.jpg",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/mai-cap?secret=1AGZxeIbiHv7Ax8NqfMYYgvw",
+      download: "https://kiga-studio.itch.io/mai-cap",
     },
   },
   {
@@ -801,8 +801,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/blackjackk/Screenshot 31-05-2024 081724.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/blackjack-k?secret=ajlySw5DO2uLbPCw33qST8oz8k",
-      play: "https://kiga-studio.itch.io/blackjack-k-web?secret=0EUfFR9pSznlS4357ELqQT2chI",
+      download: "https://kiga-studio.itch.io/blackjack-k",
+      play: "https://kiga-studio.itch.io/blackjack-k-web",
     },
   },
   {
@@ -813,8 +813,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/zombiehunter/Screenshot 28-11-2024 090818.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/zombie-hunter?secret=XR3MdPznFBKgdnFD0Ctm5qMjo",
-      play: "https://kiga-studio.itch.io/zombie-hunter-web?secret=OOJhKhAJc8twYeJUgw0STtXu0E",
+      download: "https://kiga-studio.itch.io/zombie-hunter",
+      play: "https://kiga-studio.itch.io/zombie-hunter-web",
     },
   },
   {
@@ -825,7 +825,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/unitychango/Screenshot 24-05-2024 101132.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/unity-chan-go?secret=Ge7bqHmXLqi0V5BRe8Kn8rQuY",
+      download: "https://kiga-studio.itch.io/unity-chan-go",
     },
   },
   {
@@ -836,8 +836,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/bong/Screenshot-20-05-2024 13_43_37.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/bong?secret=PZ9hNv6uQGTneLfW7yLq0fezc",
-      play: "https://kiga-studio.itch.io/bong-web?secret=gbEWguHHTpYYCTz10dws7LRXY",
+      download: "https://kiga-studio.itch.io/bong",
+      play: "https://kiga-studio.itch.io/bong-web",
     },
   },
   {
@@ -848,7 +848,7 @@ window.KIGA_GAMES = [
     badge: "online", featured: false,
     images: ["img/truykid/Screenshot 24-11-2024 081220.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/truy-kid?secret=h3c0pPvFZDKMpO7NC8X9WXU1XU",
+      download: "https://kiga-studio.itch.io/truy-kid",
     },
   },
   {
@@ -859,8 +859,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/justaimandshoot/Screenshot 11-05-2024 223645.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/just-aim-and-shoot?secret=1RzyJGGveRgKypmV1HBlklOYtU",
-      play: "https://kiga-studio.itch.io/just-aim-and-shoot-web?secret=JeI7goyOc6ypbVqKpPku4p4fqHo",
+      download: "https://kiga-studio.itch.io/just-aim-and-shoot",
+      play: "https://kiga-studio.itch.io/just-aim-and-shoot-web",
     },
   },
   {
@@ -871,7 +871,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/divisorduel/Screenshot 11-05-2024 230808.jpg"],
     links: {
-      play: "https://kiga-studio.itch.io/divisor-duel-web?secret=O0B0FA6yEZA31qMrc9Re1HrQUY",
+      play: "https://kiga-studio.itch.io/divisor-duel-web",
       apk: "download/Divisor Duel.apk",
     },
   },
@@ -883,7 +883,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/kcaro/kcaro.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/kcaro?secret=GKBuThKXNYYoWU1EkjdwKDqKSs0",
+      download: "https://kiga-studio.itch.io/kcaro",
     },
   },
   {
@@ -894,7 +894,7 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/kcaro/kcarolan.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/kcaro-lan?secret=T2JOtQdwupDqZdr5FUHyV7z7WL8",
+      download: "https://kiga-studio.itch.io/kcaro-lan",
     },
   },
   {
@@ -905,8 +905,8 @@ window.KIGA_GAMES = [
     badge: "", featured: false,
     images: ["img/dodgeboom/Screenshot 11-05-2024 223440.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/dodge-boom?secret=pnEVL0RJrHD5lZKDYLcjj6a4cno",
-      play: "https://kiga-studio.itch.io/dodge-boom-web?secret=nf1GA9drah4PplXBLkSR4FiPhc",
+      download: "https://kiga-studio.itch.io/dodge-boom",
+      play: "https://kiga-studio.itch.io/dodge-boom-web",
       apk: "download/DodgeBoom.apk",
     },
   },
@@ -918,8 +918,8 @@ window.KIGA_GAMES = [
     badge: "updated", featured: false,
     images: ["img/koutplayed/Screenshot 11-05-2024 230705.jpg"],
     links: {
-      download: "https://kiga-studio.itch.io/koutplayed?secret=H5nUVr79zqes3vZb2OD6xdDpNrM",
-      play: "https://kiga-studio.itch.io/koutplayed-web?secret=6TtYoOLJFS53d0XzH1NW6LZWtU4",
+      download: "https://kiga-studio.itch.io/koutplayed",
+      play: "https://kiga-studio.itch.io/koutplayed-web",
       apk: "download/KOutplayed!.apk",
     },
   },
@@ -947,7 +947,7 @@ window.KIGA_GAMES = [
       "img/taotap/Slide4.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/tao-tap?secret=r3jFk9LZ1I0BaCyV38w7fIHYHfg",
+      download: "https://kiga-studio.itch.io/tao-tap",
     },
   },
   {
@@ -963,8 +963,8 @@ window.KIGA_GAMES = [
       "img/runningimpact/Slide4.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/running-impact?secret=VEv7pEArHq2PPlEpyYqaHpZg",
-      play: "https://kiga-studio.itch.io/running-impact-web?secret=ZNhWY3VjrPOMvxthReTHuitb0",
+      download: "https://kiga-studio.itch.io/running-impact",
+      play: "https://kiga-studio.itch.io/running-impact-web",
     },
   },
   {
@@ -981,8 +981,8 @@ window.KIGA_GAMES = [
       "img/findingnumber/Slide5.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/finding-number?secret=X8FJeECje1TzmYZhdUfQhU36n88",
-      play: "https://kiga-studio.itch.io/finding-number-web?secret=SrsCVCCDDphGUMf48pfutfLP7xg",
+      download: "https://kiga-studio.itch.io/finding-number",
+      play: "https://kiga-studio.itch.io/finding-number-web",
       apk: "download/Finding Number.apk",
     },
   },
@@ -1000,8 +1000,8 @@ window.KIGA_GAMES = [
       "img/lowparkour/Slide4.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/low-parkour?secret=ac1pdHcW2XmkoyJLf8GIylpME",
-      play: "https://kiga-studio.itch.io/low-parkour-web?secret=N8upNECF741eEccKuY4opDkI",
+      download: "https://kiga-studio.itch.io/low-parkour",
+      play: "https://kiga-studio.itch.io/low-parkour-web",
     },
   },
   {
@@ -1018,8 +1018,8 @@ window.KIGA_GAMES = [
       "img/astrovilaquest/Slide4.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/astrovila-quest-chapter-1?secret=Kr3iK6c9Nct2JhQdaigLzT8",
-      play: "https://kiga-studio.itch.io/astrovila-quest-chapter-1-web?secret=eaCHlVkxH9oI1GFuYeVmaoEp8U",
+      download: "https://kiga-studio.itch.io/astrovila-quest-chapter-1",
+      play: "https://kiga-studio.itch.io/astrovila-quest-chapter-1-web",
     },
   },
   {
@@ -1037,7 +1037,7 @@ window.KIGA_GAMES = [
       "img/simplesnake/Slide5.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/simple-snake?secret=lRcvSZefs7PQVkjsUE4cWm50M",
+      download: "https://kiga-studio.itch.io/simple-snake",
     },
   },
   {
@@ -1072,7 +1072,7 @@ window.KIGA_GAMES = [
       "img/edendragon/Slide8.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/eden-dragon?secret=2QlRmN9vM9Uj5DNPskTOw6Cmjmc",
+      download: "https://kiga-studio.itch.io/eden-dragon",
     },
   },
   {
@@ -1091,8 +1091,8 @@ window.KIGA_GAMES = [
       "img/merioadventure/Slide6.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/merio-adventure?secret=pHGE4AQ49rf1EXzAX1YtxCH2k",
-      play: "https://kiga-studio.itch.io/merio-adventure-web?secret=EiCxFQ4Q3QZ0VYIzbx9ekXUloiE",
+      download: "https://kiga-studio.itch.io/merio-adventure",
+      play: "https://kiga-studio.itch.io/merio-adventure-web",
     },
   },
   {
@@ -1109,8 +1109,8 @@ window.KIGA_GAMES = [
       "img/floppybird/Slide4.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/floppy-bird?secret=ORIApYW6fBqXKjl4sg6aUFdWfI",
-      play: "https://kiga-studio.itch.io/floppy-bird-web?secret=GBX4h2Rloz7ri7nKws7ktmLws",
+      download: "https://kiga-studio.itch.io/floppy-bird",
+      play: "https://kiga-studio.itch.io/floppy-bird-web",
     },
   },
   {
@@ -1130,7 +1130,7 @@ window.KIGA_GAMES = [
       "img/battlepercent/Slide7.PNG",
     ],
     links: {
-      download: "https://kiga-studio.itch.io/battle-percent-20?secret=fU19mo6ufgowv6bx6Uo1GKLgWE",
+      download: "https://kiga-studio.itch.io/battle-percent-20",
     },
   },
   {
