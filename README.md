@@ -4,6 +4,15 @@ The Kiga Studio game store: https://kietga.github.io
 
 Plain HTML, CSS and JavaScript. There is nothing to build. Open `index.html` to see it.
 
+## Pages
+
+| File | What it is |
+|---|---|
+| `index.html`, `browse.html`, `game.html`, `about.html` | Drawn by `js/store.js`. The About text is in its `about` function |
+| `fun.html` | Four small games, in `js/fun.js` |
+| `js/mascot.js` | Kiko, the mascot on every page. Its name and lines are at the top |
+| `img/kiga-avatar.jpg` | The About photo. Replace it with another square picture to change it |
+
 ## Add a game
 
 1. Put the screenshots in a folder, for example `img/mygame/`. Landscape (16:9) looks best. The first one is the cover.

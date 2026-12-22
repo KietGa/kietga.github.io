@@ -227,6 +227,47 @@ h2 { font-size: 1.4rem; }
 .facts dd a { display: inline-block; margin: 2px 0 2px 6px; padding: 3px 12px; border-radius: 14px; background: color-mix(in srgb, var(--c) 20%, transparent); color: var(--c); transition: background .2s, color .2s; }
 .facts dd a:hover { background: var(--c); color: #14101e; }
 
+/* About */
+.about { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px 52px; align-items: center; margin-top: 52px; }
+.about h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: 16px; }
+.about p { max-width: 58ch; font-size: 1.14rem; margin-bottom: 14px; }
+.about-links { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 10px; }
+.avatar-card { position: relative; width: 100%; max-width: 300px; aspect-ratio: 1; padding: 6px; border-radius: 34px; background: linear-gradient(140deg, #ff5a4d, #c81e6a 55%, #6e46ff); box-shadow: 0 18px 70px rgb(222 36 80 / .35); }
+.avatar-card img { width: 100%; height: 100%; object-fit: cover; border-radius: 28px; }
+.likes { list-style: none; margin: 0; padding: 0; }
+.likes li { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 4px 52px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
+.likes li:first-child { border-top: 0; }
+.likes b { font-size: 1.14rem; font-weight: 800; color: var(--c); }
+.likes span { display: flex; flex-wrap: wrap; gap: 8px; }
+.likes a { padding: 7px 16px; border-radius: 18px; background: color-mix(in srgb, var(--c) 16%, transparent); font-weight: 700; transition: background .2s, color .2s; }
+.likes a:hover { background: var(--c); color: #14101e; }
+.about-site p { max-width: 66ch; font-size: 1.1rem; margin-bottom: 12px; }
+.about-site a { color: var(--c); font-weight: 700; transition: color .2s; }
+.about-site a:hover { color: #fff; }
+.year { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px 24px; padding: 18px 0; }
+.year h3 { font: 400 1.4rem/1.2 var(--display); }
+.year h3 span { display: block; margin-top: 4px; font: 700 .95rem Nunito, system-ui, sans-serif; color: var(--muted); }
+.year-games { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+.year-games a { border-radius: 8px; transition: transform .25s var(--ease), box-shadow .25s; }
+.year-games img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; background: var(--panel); }
+.year-games a:hover { position: relative; z-index: 1; transform: scale(1.18); box-shadow: 0 0 0 2px var(--c), 0 8px 24px rgb(0 0 0 / .5); }
+
+/* Kiko the mascot. The box sits at Kiko's feet and js/mascot.js moves it. */
+.kiko { position: fixed; z-index: 15; left: 0; top: 0; width: 0; height: 0; }
+.kiko-body { position: absolute; left: -30px; bottom: 0; width: 60px; height: 58px; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; filter: drop-shadow(0 3px 5px rgb(0 0 0 / .5)); }
+.kiko-body:active { cursor: grabbing; }
+.kiko-body svg { display: block; width: 100%; height: 100%; overflow: visible; transform: scaleX(var(--face, 1)); }
+.kiko-body g { transform-box: fill-box; }
+.kiko-bubble { position: absolute; bottom: 72px; width: max-content; max-width: min(270px, 84vw); padding: 12px 16px; border-radius: 16px; transform: translateX(-50%); background: #fff; color: #1a1424; font-size: 1rem; font-weight: 700; line-height: 1.35; box-shadow: 0 8px 30px rgb(0 0 0 / .45); }
+.kiko-bubble.below { bottom: auto; top: 10px; }
+.kiko-bubble div { display: flex; gap: 8px; margin-top: 10px; }
+.kiko-bubble button { min-height: 38px; padding: 0 14px; border: 0; border-radius: 10px; background: #ece8f3; color: #1a1424; font-size: .92rem; font-weight: 800; cursor: pointer; transition: background .2s; }
+.kiko-bubble button:first-child { background: var(--red); color: #fff; }
+.kiko-bubble button:hover { background: #d9d2e6; }
+.kiko-bubble button:first-child:hover { background: #b81a1a; }
+.kiko-toggle { padding: 10px 0; border: 0; background: none; font-weight: 700; cursor: pointer; transition: color .2s; }
+.kiko-toggle:hover { color: #ff7a72; }
+
 /* Footer */
 .site-footer { margin-top: 88px; border-top: 1px solid var(--line); color: var(--muted); }
 .site-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 26px; }
@@ -262,7 +303,17 @@ h2 { font-size: 1.4rem; }
   .chips button { flex: none; }
 }
 
+@media (max-width: 800px) {
+  .about { grid-template-columns: minmax(0, 1fr); margin-top: 32px; }
+  .avatar-card { max-width: 210px; }
+  .likes li { grid-template-columns: minmax(0, 1fr); }
+  .year { grid-template-columns: minmax(0, 1fr); }
+  .year-games { grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); }
+}
+
 @media (max-width: 560px) {
+  .kiko-body { width: 50px; height: 48px; left: -25px; }
+  .kiko-bubble { bottom: 60px; }
   body { font-size: 16px; }
   .site-header .wrap { flex-wrap: wrap; justify-content: space-between; }
   .search { order: 3; width: 100%; }
@@ -305,10 +356,24 @@ h2 { font-size: 1.4rem; }
   .reveal.in .section-head { animation: rise .6s var(--ease) backwards; }
   .reveal.in .card, .reveal.in .genre, .grid.enter .card { animation: rise .6s var(--ease) backwards; animation-delay: calc(var(--i, 0) * 45ms); }
   .shot img.swap { animation: appear .35s; }
+
+  .kiko-body .eyes { animation: blink 4.5s infinite; }
+  .kiko-body[data-mode=walk] .leg, .kiko-body[data-mode=drag] .leg { animation: walk .32s steps(2, jump-none) infinite alternate; }
+  .kiko-body[data-mode=walk] .leg.two, .kiko-body[data-mode=drag] .leg.two { animation-direction: alternate-reverse; }
+  .kiko-body[data-mode=idle] svg { animation: breathe 2.2s ease-in-out infinite alternate; transform-origin: bottom; }
+  .kiko-body[data-mode=air] .arm, .kiko-body[data-mode=drag] .arm { transform: translateY(-12px); }
+  .kiko-body.wave .arm.two { animation: wave .3s ease-in-out infinite alternate; }
+  .kiko-body.pop { animation: pop .4s var(--ease); }
+  .kiko-bubble { animation: appear .2s; }
 }
 @keyframes fill { to { transform: scaleX(1); } }
 @keyframes drift { from { transform: scale(1.09); } }
 @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
+@keyframes blink { 0%, 94%, 100% { scale: 1 1; } 97% { scale: 1 .1; } }
+@keyframes walk { to { transform: translateY(-6px); } }
+@keyframes breathe { to { scale: 1 .95; } }
+@keyframes wave { from { transform: translateY(-8px); } to { transform: translateY(-20px); } }
+@keyframes pop { 40% { transform: translateY(-16px); } }
 @keyframes appear { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }

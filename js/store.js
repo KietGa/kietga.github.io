@@ -107,7 +107,7 @@
     $('#header').innerHTML = `<a class="skip" href="#main">Skip to content</a>
       <div class="wrap">
         <a class="brand" href="index.html"><img src="img/kiga.png" alt="" width="42" height="42">Kiga Games</a>
-        <nav class="site-nav" aria-label="Main">${link('index.html', 'Home', 'home')}${link('browse.html', 'Browse', 'browse')}</nav>
+        <nav class="site-nav" aria-label="Main">${link('index.html', 'Home', 'home')}${link('browse.html', 'Browse', 'browse')}${link('fun.html', 'Fun', 'fun')}${link('about.html', 'About', 'about')}</nav>
         <form class="search" action="browse.html" role="search">${icons.search}<input type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off"></form>
       </div>`;
     $('#footer').innerHTML = `<div class="wrap"><span>© ${new Date().getFullYear()} Kiga Studio</span>
@@ -330,6 +330,42 @@
     wireReveal();
   }
 
+  /* About */
+  function about() {
+    const first = games[games.length - 1];
+    const years = {};
+    games.forEach((g) => (years[g.released.slice(0, 4)] ||= []).push(g));
+    const find = (id) => games.find((g) => g.id === id);
+    const gameLink = (id) => (find(id) ? `<a href="${gameUrl(find(id))}">${esc(find(id).title)}</a>` : '');
+    // What Kiga likes, with games here that show it.
+    const likes = [
+      ['Anime', '#ff82b2', [gameLink('waifu-defense'), gameLink('unity-chan-go')]],
+      ['Card games', '#f27acb', [gameLink('kabide'), '<a href="browse.html?genre=Cards%20%26%20Board">All card and board games</a>']],
+      ['Roguelikes', '#d29bff', [gameLink('scoundrel'), '<a href="browse.html?genre=Roguelike">All roguelikes</a>']],
+      ['Music and rhythm games', '#ffb52e', [gameLink('rhymix-2'), '<a href="fun.html?play=beat">Beat Tap</a>']],
+      ['Playing with friends', '#62cbff', ['<a href="browse.html?q=multiplayer">All multiplayer games</a>']],
+    ];
+    $('#main').innerHTML = `<div class="wrap">
+      <section class="about">
+        <div class="avatar-card"><img src="img/kiga-avatar.jpg" width="480" height="480" alt="Kiga, wearing glasses and headphones"></div>
+        <div><h1>Hi, I'm Kiga</h1>
+          <p>Making games is my job. It's also what I do when I'm not working, and this website is where those games end up.</p>
+          <p>I build them mostly in Unity, under the name Kiga Studio. Some are big, some are silly, and some started as "what if I mixed these two games together?"</p>
+          <p class="about-links"><a class="btn primary gleam" href="browse.html">See my games</a><a class="btn" href="https://discord.gg/KuQ9JjSFZq" target="_blank" rel="noopener">Join the Discord</a></p></div>
+      </section>
+      <section class="section reveal" aria-label="Things I like" style="--c:#ff82b2"><div class="section-head">${icons.star}<h2>Things I like</h2></div>
+        <ul class="likes">${likes.map(([name, tint, links]) => `<li style="--c:${tint}"><b>${name}</b><span>${links.filter(Boolean).join('')}</span></li>`).join('')}</ul></section>
+      <section class="section reveal" aria-label="About this website" style="--c:var(--browser)"><div class="section-head">${icons.Browser}<h2>About this website</h2></div>
+        <div class="about-site"><p>Kiga Games holds ${games.length} of my games, and all of them are free. Some run right in your browser, and the rest are downloads for PC or Android.</p>
+          <p>The oldest one here is <a href="${gameUrl(first)}">${esc(first.title)}</a> from ${date(first.released)}. If you only have a minute, try the small games on the <a href="fun.html">Fun page</a>.</p></div></section>
+      <section class="section reveal" aria-label="Year by year" style="--c:#ffc53d"><div class="section-head">${icons.grid}<h2>Year by year</h2></div>
+        ${Object.entries(years).sort((a, b) => b[0] - a[0]).map(([year, list]) => `<div class="year"><h3>${year}<span>${list.length} ${list.length === 1 ? 'game' : 'games'}</span></h3>
+          <div class="year-games">${list.map((g) => `<a href="${gameUrl(g)}" title="${esc(g.title)}" style="--c:${color(g.genres[0])}"><img src="${src(thumb(g))}" data-full="${src(g.images[0])}" alt="${esc(g.title)}" loading="lazy"></a>`).join('')}</div></div>`).join('')}</section></div>`;
+    wireReveal();
+  }
+
   layout();
-  ({ home, browse, game: gamePage })[page]();
+  // The Fun page is drawn by js/fun.js, which uses these.
+  window.KIGA = { games, $, $$, esc, src, thumb, gameUrl, color, icons, params, calm };
+  ({ home, browse, about, game: gamePage })[page]?.();
 })();
