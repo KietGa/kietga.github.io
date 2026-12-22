@@ -26,8 +26,22 @@
     Android: svg('<rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M11 18h2"/>'),
     play: svg('<path d="M7 4v16l13-8z"/>', true),
     download: svg('<path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/>'),
+    hot: svg('<path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-2.500 1.200-4 2.500-5 .2 1.500 1 2.500 2 3C10 8.500 10.500 5 12 2z"/>', true),
+    updated: svg('<path d="M20 11a8 8 0 1 0-2.300 6.500M20 5v6h-6"/>'),
+    online: svg('<path d="M4 10a12 12 0 0 1 16 0M7.500 14a7 7 0 0 1 9 0"/><circle cx="12" cy="18" r="1" fill="currentColor"/>'),
+    star: svg('<path d="m12 2 2.700 6.800L22 9.500l-5.600 4.600L18.200 21 12 17.200 5.800 21l1.800-6.900L2 9.500l7.300-.7z"/>', true),
+    friends: svg('<circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500c2.200.8 3.500 2.600 3.500 5.500"/>'),
+    grid: svg('<rect x="3" y="3" width="7.500" height="7.500" rx="2"/><rect x="13.500" y="3" width="7.500" height="7.500" rx="2"/><rect x="3" y="13.500" width="7.500" height="7.500" rx="2"/><rect x="13.500" y="13.500" width="7.500" height="7.500" rx="2"/>'),
   };
   const badges = { hot: 'Hot', updated: 'Updated', online: 'Online' };
+  // Each genre has its own colour. A genre that is not here gets one made from its name.
+  const genreColors = {
+    Action: '#ff7066', Adventure: '#45d694', Arcade: '#ffb52e', 'Cards & Board': '#f27acb', Casual: '#62cbff',
+    Fighting: '#ff8c52', Horror: '#b58aff', Platformer: '#8fe05c', Puzzle: '#a3a0ff', Racing: '#ffdc4a',
+    Rhythm: '#ff82b2', Roguelike: '#d29bff', Shooter: '#ff7a85', Sports: '#3fdcc9', Strategy: '#7db2ff',
+  };
+  const color = (genre) => genreColors[genre] || `hsl(${[...genre].reduce((n, c) => n + c.charCodeAt(0) * 37, 0) % 360} 85% 70%)`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* Images: use the original when a small cover is missing, and frame portrait art. */
   document.addEventListener('error', (e) => {
@@ -40,7 +54,7 @@
   document.addEventListener('load', (e) => {
     const img = e.target;
     const box = img.tagName === 'IMG' && img.closest('.cover');
-    if (!box || box.classList.contains('portrait') || img.naturalHeight <= img.naturalWidth) return;
+    if (!box || img.classList.contains('back') || box.classList.contains('portrait') || img.naturalHeight <= img.naturalWidth) return;
     box.classList.add('portrait');
     const back = new Image();
     back.className = 'back';
@@ -49,13 +63,43 @@
     box.prepend(back);
   }, true);
 
+  /* Cards glow with a blurred copy of their own cover, made the first time they are hovered. */
+  document.addEventListener('pointerover', (e) => {
+    const box = e.target.closest?.('.card');
+    if (!box || e.pointerType === 'touch' || $('.glow', box)) return;
+    const glow = new Image();
+    glow.className = 'glow';
+    glow.alt = '';
+    glow.src = $('.cover img:not(.back)', box).src;
+    box.prepend(glow);
+  });
+  // The cover that was clicked grows into the screenshot on the game page.
+  document.addEventListener('click', (e) => {
+    const box = e.target.closest?.('.card');
+    if (!box) return;
+    $$('.cover, .shot').forEach((c) => { c.style.viewTransitionName = 'none'; });
+    $('.cover', box).style.viewTransitionName = 'cover';
+  });
+
   /* Shared pieces */
-  function card(g) {
-    return `<a class="card" href="${gameUrl(g)}">
-      <span class="cover"><img src="${src(thumb(g))}" data-full="${src(g.images[0])}" alt="" loading="lazy">${g.badge ? `<span class="badge ${g.badge}">${badges[g.badge]}</span>` : ''}</span>
+  const tag = (g, open) => (g.badge ? `<span class="tag t-${g.badge}${open ? ' open' : ''}">${icons[g.badge]}<b>${badges[g.badge]}</b></span>` : '');
+
+  function card(g, i) {
+    return `<a class="card" href="${gameUrl(g)}" title="${esc(g.title)}" style="--c:${color(g.genres[0])};--i:${Math.min(i, 11)}">
+      <span class="cover gleam"><img src="${src(thumb(g))}" data-full="${src(g.images[0])}" alt="" loading="lazy">${tag(g)}</span>
       <span class="card-title">${esc(g.title)}</span>
-      <span class="card-meta"><span>${esc(g.genres[0])}</span><span class="platforms">${g.platforms.map((p) => `<span title="${p}">${icons[p]}<span class="sr">${p}</span></span>`).join('')}</span></span>
+      <span class="card-meta"><span>${esc(g.genres[0])}</span><span class="platforms">${g.platforms.map((p) => `<span class="${p}">${icons[p]}<span class="sr">${p}</span></span>`).join('')}</span></span>
     </a>`;
+  }
+
+  // Sections rise into view the first time they are scrolled to.
+  function wireReveal() {
+    const seen = new IntersectionObserver((entries) => entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      seen.unobserve(e.target);
+    }), { rootMargin: '0px 0px -8% 0px' });
+    $$('.reveal').forEach((x) => seen.observe(x));
   }
 
   function layout() {
@@ -68,17 +112,17 @@
       </div>`;
     $('#footer').innerHTML = `<div class="wrap"><span>© ${new Date().getFullYear()} Kiga Studio</span>
       <nav aria-label="Social links">
-        <a href="https://www.youtube.com/channel/UCnbIUsnpXaXXc7Y9SeCZ4OA" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.facebook.com/ga.kiet.925" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://github.com/KietGa" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://discord.gg/KuQ9JjSFZq" target="_blank" rel="noopener">Discord</a>
+        <a href="https://www.youtube.com/channel/UCnbIUsnpXaXXc7Y9SeCZ4OA" target="_blank" rel="noopener" style="--c:#ff5c5c">YouTube</a>
+        <a href="https://www.facebook.com/ga.kiet.925" target="_blank" rel="noopener" style="--c:#6ea8ff">Facebook</a>
+        <a href="https://github.com/KietGa" target="_blank" rel="noopener" style="--c:#ffffff">GitHub</a>
+        <a href="https://discord.gg/KuQ9JjSFZq" target="_blank" rel="noopener" style="--c:#9aa5ff">Discord</a>
       </nav></div>`;
   }
 
-  function shelf(title, list, href) {
+  function shelf(title, list, icon, tint, href) {
     if (!list.length) return '';
-    return `<section class="section" data-shelf aria-label="${esc(title)}">
-      <div class="section-head"><h2>${href ? `<a href="${href}">${esc(title)}</a>` : esc(title)}</h2>
+    return `<section class="section reveal" data-shelf aria-label="${esc(title)}" style="--c:${tint}">
+      <div class="section-head">${icons[icon]}<h2>${href ? `<a href="${href}">${esc(title)}</a>` : esc(title)}</h2>
         <button class="arrow" data-dir="-1" aria-label="Scroll left">${icons.left}</button>
         <button class="arrow" data-dir="1" aria-label="Scroll right">${icons.right}</button></div>
       <div class="shelf">${list.map(card).join('')}</div></section>`;
@@ -103,10 +147,11 @@
   function hero(list) {
     if (!list.length) return '';
     return `<section class="hero" aria-label="Featured games">
+      <div class="hero-glow" aria-hidden="true">${list.map((g) => `<img src="${src(thumb(g))}" data-full="${src(g.images[0])}" alt="">`).join('')}</div>
       <div class="hero-stage">${list.map((g, i) => `<div class="hero-slide">
         <img src="${src(g.images[0])}" alt="" ${i ? 'loading="lazy"' : ''}>
-        <div class="hero-text"><h2>${esc(g.title)}</h2><p>${esc(g.desc)}</p><a class="btn primary" href="${gameUrl(g)}">Get for free</a></div></div>`).join('')}</div>
-      <div class="hero-list">${list.map((g) => `<button type="button"><img src="${src(thumb(g))}" data-full="${src(g.images[0])}" alt=""><span>${esc(g.title)}</span></button>`).join('')}</div>
+        <div class="hero-text"><h2>${esc(g.title)}</h2><p>${esc(g.desc)}</p><a class="btn primary gleam" href="${gameUrl(g)}">Get for free</a></div></div>`).join('')}</div>
+      <div class="hero-list">${list.map((g) => `<button type="button" style="--c:${color(g.genres[0])}"><img src="${src(thumb(g))}" data-full="${src(g.images[0])}" alt=""><span>${esc(g.title)}</span></button>`).join('')}</div>
     </section>`;
   }
 
@@ -114,21 +159,21 @@
     const root = $('.hero');
     if (!root) return;
     const slides = $$('.hero-slide', root);
-    const buttons = $$('.hero-list button', root);
+    const glows = $$('.hero-glow img', root);
+    const list = $('.hero-list', root);
+    const buttons = $$('button', list);
     let current = 0;
-    let stopped = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const show = (i) => {
       current = i;
-      slides.forEach((s, n) => s.classList.toggle('on', n === i));
+      [slides, glows].forEach((set) => set.forEach((s, n) => s.classList.toggle('on', n === i)));
       buttons.forEach((b, n) => (n === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
     };
+    // The bar filling up behind the current game is the timer: when it is full, the next game shows.
     // Once someone picks a game, stop changing it under them.
-    buttons.forEach((b, i) => b.addEventListener('click', () => { stopped = true; show(i); }));
+    list.classList.toggle('auto', !calm && slides.length > 1);
+    list.addEventListener('animationend', (e) => { if (e.animationName === 'fill') show((current + 1) % slides.length); });
+    buttons.forEach((b, i) => b.addEventListener('click', () => { list.classList.remove('auto'); show(i); }));
     show(0);
-    setInterval(() => {
-      if (stopped || document.hidden || root.matches(':hover') || root.contains(document.activeElement)) return;
-      show((current + 1) % slides.length);
-    }, 7000);
   }
 
   function countGenres() {
@@ -137,71 +182,89 @@
     return Object.entries(counts).sort((a, b) => a[0].localeCompare(b[0]));
   }
 
+  function genreTiles() {
+    const used = new Set();
+    return countGenres().map(([name, n], i) => {
+      const list = games.filter((g) => g.genres.includes(name));
+      // Prefer a game whose main genre this is, and avoid showing one cover twice.
+      const pick = list.find((g) => g.genres[0] === name && !used.has(g)) || list.find((g) => !used.has(g)) || list[0];
+      used.add(pick);
+      return `<a class="genre gleam" href="browse.html?genre=${encodeURIComponent(name)}" style="--c:${color(name)};--i:${Math.min(i, 11)}"><img src="${src(thumb(pick))}" data-full="${src(pick.images[0])}" alt="" loading="lazy"><b>${esc(name)}</b><span>${n}<span class="sr"> games</span></span></a>`;
+    }).join('');
+  }
+
   function home() {
     const on = (p) => games.filter((g) => g.platforms.includes(p));
     $('#main').innerHTML = `<div class="wrap"><h1 class="sr">Kiga Games: free games by Kiga Studio</h1>
       ${hero(games.filter((g) => g.featured))}
-      ${shelf('New releases', games.slice(0, 12), 'browse.html')}
-      ${shelf('Play in your browser', on('Browser').slice(0, 12), 'browse.html?platform=Browser')}
-      ${shelf('Play with friends', games.filter((g) => g.modes.includes('Multiplayer')).slice(0, 12))}
-      ${shelf('On Android', on('Android').slice(0, 12), 'browse.html?platform=Android')}
-      <section class="section" aria-label="Browse by genre"><div class="section-head"><h2>Browse by genre</h2></div>
-        <div class="genres">${countGenres().map(([name, n]) => `<a href="browse.html?genre=${encodeURIComponent(name)}">${esc(name)}<span>${n}</span></a>`).join('')}</div>
+      ${shelf('New releases', games.slice(0, 12), 'star', '#ffc53d', 'browse.html')}
+      ${shelf('Play in your browser', on('Browser').slice(0, 12), 'Browser', 'var(--browser)', 'browse.html?platform=Browser')}
+      ${shelf('Play with friends', games.filter((g) => g.modes.includes('Multiplayer')).slice(0, 12), 'friends', '#ff82b2')}
+      ${shelf('On Android', on('Android').slice(0, 12), 'Android', 'var(--android)', 'browse.html?platform=Android')}
+      <section class="section reveal" aria-label="Browse by genre" style="--c:var(--pc)"><div class="section-head">${icons.grid}<h2>Browse by genre</h2></div>
+        <div class="genres">${genreTiles()}</div>
         <p class="center"><a class="btn" href="browse.html">See all ${games.length} games</a></p></section></div>`;
     wireHero();
     wireShelves();
+    wireReveal();
   }
 
   /* Browse */
   function browse() {
     const option = (value, text) => `<option value="${esc(value)}">${esc(text)}</option>`;
+    const choice = (name, value, inside, style) => `<button type="button" data-name="${name}" data-value="${esc(value)}" ${style}>${inside}</button>`;
     $('#main').innerHTML = `<div class="wrap"><h1 class="page-title">Browse games</h1>
-      <form class="filters">
-        <label>Genre<select name="genre">${option('', 'All genres')}${countGenres().map(([n]) => option(n, n)).join('')}</select></label>
-        <label>Platform<select name="platform">${option('', 'All platforms')}${['PC', 'Browser', 'Android'].map((p) => option(p, p)).join('')}</select></label>
-        <label>Sort by<select name="sort">${option('', 'Newest first')}${option('oldest', 'Oldest first')}${option('az', 'A to Z')}</select></label>
+      <div class="chips" role="group" aria-label="Genre">${choice('genre', '', 'All genres', 'style="--c:#fff"')}${countGenres().map(([n]) => choice('genre', n, esc(n), `style="--c:${color(n)}"`)).join('')}</div>
+      <div class="toolbar">
+        <div class="tabs" role="group" aria-label="Show">${choice('tag', '', 'All', '')}${Object.entries(badges).map(([k, v]) => choice('tag', k, icons[k] + v, `class="t-${k}"`)).join('')}</div>
         <span class="count" role="status"></span>
-      </form>
+        <label>Platform<select name="platform">${option('', 'All')}${['PC', 'Browser', 'Android'].map((p) => option(p, p)).join('')}</select></label>
+        <label>Sort by<select name="sort">${option('', 'Newest')}${option('oldest', 'Oldest')}${option('az', 'A to Z')}</select></label>
+      </div>
       <div class="grid"></div>
       <div class="empty" hidden><h2>No games found</h2><p>Try a different search, or clear the filters.</p><button class="btn primary" type="button">Show all games</button></div></div>`;
     const search = $('.search input');
-    const selects = $$('.filters select');
+    const selects = $$('.toolbar select');
+    const buttons = $$('[data-name]');
 
-    const draw = () => {
+    const draw = (animate) => {
       const p = params();
       search.value = p.get('q') || '';
       selects.forEach((s) => { s.value = p.get(s.name) || ''; if (s.selectedIndex < 0) s.value = ''; });
-      const [genre, platform, sort] = selects.map((s) => s.value);
+      buttons.forEach((b) => b.setAttribute('aria-pressed', b.dataset.value === (p.get(b.dataset.name) || '')));
+      const genre = p.get('genre');
+      const badge = p.get('tag');
+      const [platform, sort] = selects.map((s) => s.value);
       const words = plain(search.value).split(' ');
       const found = games.filter((g) => {
         const text = plain([g.title, g.desc, ...g.genres, ...g.modes].join(' '));
-        return (!genre || g.genres.includes(genre)) && (!platform || g.platforms.includes(platform)) && words.every((w) => text.includes(w));
+        return (!genre || g.genres.includes(genre)) && (!badge || g.badge === badge) && (!platform || g.platforms.includes(platform)) && words.every((w) => text.includes(w));
       });
       if (sort === 'oldest') found.reverse();
       if (sort === 'az') found.sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true }));
+      $('.grid').classList.toggle('enter', animate);
       $('.grid').innerHTML = found.map(card).join('');
       $('.empty').hidden = found.length > 0;
       $('.count').textContent = `${found.length} ${found.length === 1 ? 'game' : 'games'}`;
     };
     // The address holds the filters, so it can be shared and Back works.
-    const apply = (values, replace) => {
+    const apply = (values, typing) => {
       const p = params();
       Object.entries(values).forEach(([k, v]) => (v ? p.set(k, v) : p.delete(k)));
       const url = 'browse.html' + (p.size ? '?' + p : '');
-      history[replace ? 'replaceState' : 'pushState'](null, '', url);
-      draw();
+      history[typing ? 'replaceState' : 'pushState'](null, '', url);
+      draw(!typing);
     };
-    let typed = '';
-    search.addEventListener('input', () => {
-      typed = search.value;
-      apply({ q: typed }, true);
-      search.value = typed;
-    });
+    search.addEventListener('input', () => apply({ q: search.value }, true));
     $('.search').addEventListener('submit', (e) => { e.preventDefault(); search.blur(); });
     selects.forEach((s) => s.addEventListener('change', () => apply({ [s.name]: s.value })));
-    $('.empty button').addEventListener('click', () => { apply({ q: '', genre: '', platform: '', sort: '' }); search.focus(); });
-    addEventListener('popstate', draw);
-    draw();
+    buttons.forEach((b) => b.addEventListener('click', () => apply({ [b.dataset.name]: b.dataset.value })));
+    $('.empty button').addEventListener('click', () => { apply({ q: '', genre: '', tag: '', platform: '', sort: '' }); search.focus(); });
+    addEventListener('popstate', () => draw(false));
+    draw(true);
+    // On a phone the chosen genre can be off to the side.
+    const chips = $('.chips');
+    chips.scrollLeft = $('[aria-pressed=true]', chips)?.offsetLeft - 40 || 0;
   }
 
   /* Game page */
@@ -216,7 +279,7 @@
     ].filter(Boolean);
     return list.map(([url, text, icon], i) => {
       const web = /^https?:/.test(url);
-      return `<a class="btn${i ? '' : ' primary'}" href="${web ? esc(url) : src(url)}" ${web ? 'target="_blank" rel="noopener"' : 'download'}>${icon}${esc(text)}</a>`;
+      return `<a class="btn${i ? '' : ' primary gleam'}" href="${web ? esc(url) : src(url)}" ${web ? 'target="_blank" rel="noopener"' : 'download'}>${icon}${esc(text)}</a>`;
     }).join('');
   }
 
@@ -232,7 +295,7 @@
       ['Released', date(g.released)],
       ['Updated', g.updated && g.updated !== g.released ? date(g.updated) : ''],
       ['Platforms', g.platforms.join(', ')],
-      ['Genres', g.genres.map((x) => `<a href="browse.html?genre=${encodeURIComponent(x)}">${esc(x)}</a>`).join(', ')],
+      ['Genres', g.genres.map((x) => `<a href="browse.html?genre=${encodeURIComponent(x)}" style="--c:${color(x)}">${esc(x)}</a>`).join('')],
       ['Players', (g.modes || []).join(', ')],
       ['Publisher', esc(g.publisher || 'Kiga Studio')],
     ].filter(([, v]) => v);
@@ -240,7 +303,8 @@
     const similar = games.filter((x) => x !== g && score(x)).sort((a, b) => score(b) - score(a)).slice(0, 8);
     const many = g.images.length > 1;
 
-    $('#main').innerHTML = `<div class="wrap"><h1 class="game-title">${esc(g.title)}</h1>
+    $('#main').innerHTML = `<div class="backdrop" aria-hidden="true"><img src="${src(thumb(g))}" data-full="${src(g.images[0])}" alt=""></div>
+      <div class="wrap" style="--c:${color(g.genres[0])}"><div class="game-head"><h1 class="game-title">${esc(g.title)}</h1>${tag(g, true)}</div>
       <div class="game">
         <div class="game-media">
           <a class="shot" href="${src(g.images[0])}" target="_blank" title="Open full size"><img src="${src(g.images[0])}" alt="Screenshot of ${esc(g.title)}"></a>
@@ -252,13 +316,18 @@
           <div class="actions">${actions(g)}</div>
           <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
         </aside>
-      </div>${shelf('More like this', similar)}</div>`;
+      </div>${shelf('More like this', similar, 'grid', color(g.genres[0]))}</div>`;
     $$('.shots button').forEach((b, i, buttons) => b.addEventListener('click', () => {
       buttons.forEach((x) => x.removeAttribute('aria-current'));
       b.setAttribute('aria-current', 'true');
-      $('.shot').href = $('.shot img').src = encodeURI(g.images[i]);
+      const img = $('.shot img');
+      $('.shot').href = img.src = encodeURI(g.images[i]);
+      img.classList.remove('swap');
+      void img.offsetWidth; // restarts the fade
+      img.classList.add('swap');
     }));
     wireShelves();
+    wireReveal();
   }
 
   layout();
