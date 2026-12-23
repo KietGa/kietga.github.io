@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "dragon-clash", title: "Dragon Clash",
+    desc: "Hatch eggs, raise fire and earth dragons, and fuse them into stronger ones. Then send your team into the arena and see how many waves they can survive.",
+    genres: ["Casual", "Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
+    badge: "", featured: false,
+    images: ["img/dragonclash/cover.jpg", "img/dragonclash/battle.jpg", "img/dragonclash/home.jpg", "img/dragonclash/team.jpg", "img/dragonclash/index.jpg", "img/dragonclash/skins.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/dragon-clash",
+      apk: "download/Dragon Clash.apk",
+    },
+  },
+  {
     id: "dog-battle", title: "Dog Battle: Bow Wow", oldPage: "",
     desc: "Pick a dog and bark into your microphone to overpower your opponent. The louder and faster you bark, the harder you hit.",
     genres: ["Casual", "Fighting"], modes: [], platforms: ["Android"],
