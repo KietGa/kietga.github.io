@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "voidbreak-exodus", title: "Voidbreak: Exodus",
+    desc: "Land on a hostile alien world, shoot your way through growing swarms, and stack items into a build that can take down three giant guardians. The longer you stay, the harder the planet fights back.",
+    genres: ["Shooter", "Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
+    badge: "", featured: false,
+    images: ["img/voidbreak/cover.jpg", "img/voidbreak/glasswood.jpg", "img/voidbreak/prism-hunter.jpg", "img/voidbreak/furnace.jpg", "img/voidbreak/forge-titan.jpg", "img/voidbreak/characters.jpg", "img/voidbreak/mobile.jpg", "img/voidbreak/menu.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/voidbreak-exodus",
+      apk: "https://kiga-studio.itch.io/voidbreak-exodus-android",
+    },
+  },
+  {
     id: "card-spire", title: "Card Spire",
     desc: "Climb a dark spire one card at a time. Pick the Warrior, Ranger or Arcanist, build your deck as you go, and survive three acts alone or with up to three friends online. There are 163 cards to discover.",
     genres: ["Cards & Board", "Roguelike"], modes: ["Singleplayer", "Multiplayer", "Online", "Co-op"], platforms: ["PC", "Android"],
