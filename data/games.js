@@ -5,7 +5,7 @@ window.KIGA_GAMES = [
     desc: "Land on a hostile alien world, shoot your way through growing swarms, and stack items into a build that can take down three giant guardians. The longer you stay, the harder the planet fights back.",
     genres: ["Shooter", "Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
     version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
-    badge: "", featured: false,
+    badge: "", featured: 2,
     images: ["img/voidbreak/cover.jpg", "img/voidbreak/glasswood.jpg", "img/voidbreak/prism-hunter.jpg", "img/voidbreak/furnace.jpg", "img/voidbreak/forge-titan.jpg", "img/voidbreak/characters.jpg", "img/voidbreak/mobile.jpg", "img/voidbreak/menu.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/voidbreak-exodus",
@@ -17,7 +17,7 @@ window.KIGA_GAMES = [
     desc: "Climb a dark spire one card at a time. Pick the Warrior, Ranger or Arcanist, build your deck as you go, and survive three acts alone or with up to three friends online. There are 163 cards to discover.",
     genres: ["Cards & Board", "Roguelike"], modes: ["Singleplayer", "Multiplayer", "Online", "Co-op"], platforms: ["PC", "Android"],
     version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
-    badge: "online", featured: false,
+    badge: "online", featured: 3,
     images: ["img/cardspire/cover.jpg", "img/cardspire/arcanist.jpg", "img/cardspire/ranger.jpg", "img/cardspire/coop.jpg", "img/cardspire/map.jpg", "img/cardspire/reward.jpg", "img/cardspire/shop.jpg", "img/cardspire/menu.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/card-sprie",
@@ -29,7 +29,7 @@ window.KIGA_GAMES = [
     desc: "Hatch eggs, raise fire and earth dragons, and fuse them into stronger ones. Then send your team into the arena and see how many waves they can survive.",
     genres: ["Casual", "Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
     version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
-    badge: "", featured: false,
+    badge: "", featured: 4,
     images: ["img/dragonclash/cover.jpg", "img/dragonclash/battle.jpg", "img/dragonclash/home.jpg", "img/dragonclash/team.jpg", "img/dragonclash/index.jpg", "img/dragonclash/skins.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/dragon-clash",
@@ -41,7 +41,7 @@ window.KIGA_GAMES = [
     desc: "Pick a dog and bark into your microphone to overpower your opponent. The louder and faster you bark, the harder you hit.",
     genres: ["Casual", "Fighting"], modes: [], platforms: ["Android"],
     version: "", released: "2026-08-02", updated: "",
-    badge: "hot", featured: true, publisher: "Amobear VN Game Global", note: "Contains ads and in-app purchases.",
+    badge: "hot", featured: 5, publisher: "Amobear VN Game Global", note: "Contains ads and in-app purchases.",
     images: ["img/dogbattle/dog.png"],
     links: {
       googlePlay: "https://play.google.com/store/apps/details?id=com.dogbattle.barkgame&hl=en",
@@ -238,7 +238,7 @@ window.KIGA_GAMES = [
     desc: "My attempt at a game like Risk of Rain.",
     genres: ["Roguelike", "Shooter"], modes: [], platforms: ["PC"],
     version: "2.0", released: "2026-01-11", updated: "2026-01-11",
-    badge: "hot", featured: true,
+    badge: "hot", featured: false,
     images: ["img/planet67/planet67.png"],
     links: {
       download: "https://kiga-studio.itch.io/planet-67",
@@ -260,7 +260,7 @@ window.KIGA_GAMES = [
     desc: "My attempt at a fake Holocure.",
     genres: ["Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC"],
     version: "1.0", released: "2025-12-06", updated: "2025-12-06",
-    badge: "hot", featured: true,
+    badge: "hot", featured: false,
     images: ["img/pixelsurvivor/Screenshot 06-12-2025 114152.png"],
     links: {
       download: "https://kiga-studio.itch.io/pixel-suvivor",
@@ -282,7 +282,7 @@ window.KIGA_GAMES = [
     desc: "A rhythm game where you can play any song you want!",
     genres: ["Rhythm"], modes: ["Singleplayer"], platforms: ["PC"],
     version: "2.0", released: "2025-12-01", updated: "2025-12-01",
-    badge: "hot", featured: true,
+    badge: "hot", featured: false,
     images: ["img/rhymix2/Screenshot 01-12-2025 001915.png"],
     links: {
       download: "https://kiga-studio.itch.io/rhymix-2",
@@ -505,7 +505,7 @@ window.KIGA_GAMES = [
     desc: "Balatro + Yu-Gi-Oh!",
     genres: ["Cards & Board", "Roguelike"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
     version: "1.0", released: "2025-03-09", updated: "2025-03-09",
-    badge: "hot", featured: true,
+    badge: "hot", featured: 1,
     images: ["img/kabide/Screenshot 09-03-2025 212004.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/kabide",
@@ -540,7 +540,7 @@ window.KIGA_GAMES = [
     desc: "The masterpiece of winter 2024.",
     genres: ["Casual", "Action"], modes: ["Multiplayer"], platforms: ["PC"],
     version: "2.0", released: "2024-12-30", updated: "2024-12-30",
-    badge: "hot", featured: true,
+    badge: "hot", featured: 6,
     images: [
       "img/kitchenchaos/Screenshot 09-06-2024 232324.jpg",
       "img/kitchenchaos/Screenshot 09-09-2024 075353.jpg",

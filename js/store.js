@@ -195,7 +195,7 @@
     const on = (p) => games.filter((g) => g.platforms.includes(p));
     $('#main').innerHTML = `<div class="wrap"><h1 class="site-banner"><picture><source media="(max-width: 700px)" srcset="img/banner-small.webp" width="800" height="310">
       <img src="img/banner.webp" width="1920" height="360" alt="Kiga Games: free games for PC, browser and Android" fetchpriority="high"></picture></h1>
-      ${hero(games.filter((g) => g.featured))}
+      ${hero(games.filter((g) => g.featured).sort((a, b) => a.featured - b.featured))}
       ${shelf('New releases', games.slice(0, 12), 'star', '#ffc53d', 'browse.html')}
       ${shelf('Play in your browser', on('Browser').slice(0, 12), 'Browser', 'var(--browser)', 'browse.html?platform=Browser')}
       ${shelf('Play with friends', games.filter((g) => g.modes.includes('Multiplayer')).slice(0, 12), 'friends', '#ff82b2')}

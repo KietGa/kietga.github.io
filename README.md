@@ -60,7 +60,7 @@ The game now appears in New releases, Browse, search and its genre, and has its 
 | `platforms` | `PC`, `Browser`, `Android` |
 | `released`, `updated` | Year-month-day |
 | `badge` | `"hot"`, `"updated"`, `"online"` or `""` |
-| `featured` | `true` shows it in the big banner. About 6 looks best |
+| `featured` | A number shows it in the big slideshow on Home, in that order: `1` comes first. `false` leaves it out. About 6 looks best |
 | `links` | Any of `play`, `download`, `googlePlay`, `apk`, and `extra: [{ label: "Mod Store", url: "https://..." }]` |
 | `note` | Optional small text under "Free" |
 | `publisher` | Optional. Kiga Studio if left out |
