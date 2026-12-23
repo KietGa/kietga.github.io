@@ -12,6 +12,8 @@ Plain HTML, CSS and JavaScript. There is nothing to build. Open `index.html` to 
 | `fun.html` | Four small games, in `js/fun.js` |
 | `js/mascot.js` | Kiko, the mascot on every page. Its name and lines are at the top |
 | `img/logo.svg` | The logo. `logo-1024.png` (see-through) and `logo-1024-dark.png` are for other sites |
+| `img/banner.webp`, `img/banner-small.webp` | The banner on Home, for computers and phones |
+| `img/pattern.svg` | The background pattern on every page |
 | `img/kiga-avatar.jpg` | The About photo. Replace it with another square picture to change it |
 
 ## Add a game

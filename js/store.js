@@ -147,7 +147,6 @@
   function hero(list) {
     if (!list.length) return '';
     return `<section class="hero" aria-label="Featured games">
-      <div class="hero-glow" aria-hidden="true">${list.map((g) => `<img src="${src(thumb(g))}" data-full="${src(g.images[0])}" alt="">`).join('')}</div>
       <div class="hero-stage">${list.map((g, i) => `<div class="hero-slide">
         <img src="${src(g.images[0])}" alt="" ${i ? 'loading="lazy"' : ''}>
         <div class="hero-text"><h2>${esc(g.title)}</h2><p>${esc(g.desc)}</p><a class="btn primary gleam" href="${gameUrl(g)}">Get for free</a></div></div>`).join('')}</div>
@@ -159,13 +158,12 @@
     const root = $('.hero');
     if (!root) return;
     const slides = $$('.hero-slide', root);
-    const glows = $$('.hero-glow img', root);
     const list = $('.hero-list', root);
     const buttons = $$('button', list);
     let current = 0;
     const show = (i) => {
       current = i;
-      [slides, glows].forEach((set) => set.forEach((s, n) => s.classList.toggle('on', n === i)));
+      slides.forEach((s, n) => s.classList.toggle('on', n === i));
       buttons.forEach((b, n) => (n === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
     };
     // The bar filling up behind the current game is the timer: when it is full, the next game shows.
@@ -195,7 +193,8 @@
 
   function home() {
     const on = (p) => games.filter((g) => g.platforms.includes(p));
-    $('#main').innerHTML = `<div class="wrap"><h1 class="sr">Kiga Games: free games by Kiga Studio</h1>
+    $('#main').innerHTML = `<div class="wrap"><h1 class="site-banner"><picture><source media="(max-width: 700px)" srcset="img/banner-small.webp" width="800" height="310">
+      <img src="img/banner.webp" width="1920" height="360" alt="Kiga Games: free games for PC, browser and Android" fetchpriority="high"></picture></h1>
       ${hero(games.filter((g) => g.featured))}
       ${shelf('New releases', games.slice(0, 12), 'star', '#ffc53d', 'browse.html')}
       ${shelf('Play in your browser', on('Browser').slice(0, 12), 'Browser', 'var(--browser)', 'browse.html?platform=Browser')}
