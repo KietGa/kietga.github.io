@@ -106,7 +106,7 @@
     const link = (href, name, id) => `<a href="${href}"${page === id ? ' aria-current="page"' : ''}>${name}</a>`;
     $('#header').innerHTML = `<a class="skip" href="#main">Skip to content</a>
       <div class="wrap">
-        <a class="brand" href="index.html"><img src="img/kiga.png" alt="" width="42" height="42">Kiga Games</a>
+        <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="42" height="42">Kiga Games</a>
         <nav class="site-nav" aria-label="Main">${link('index.html', 'Home', 'home')}${link('browse.html', 'Browse', 'browse')}${link('fun.html', 'Fun', 'fun')}${link('about.html', 'About', 'about')}</nav>
         <form class="search" action="browse.html" role="search">${icons.search}<input type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off"></form>
       </div>`;

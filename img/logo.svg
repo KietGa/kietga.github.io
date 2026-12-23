@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <title>Kiga Games</title>
+  <path fill="#ee3a35" d="M28 2h8v6h-8zM10 12h44v46H10z"/>
+  <path fill="#c9252b" d="M10 52h44v6H10z"/>
+  <path fill="#eceaf4" d="M10 8h44v6H10zM4 12h8v14H4zM52 12h8v14h-8z"/>
+  <path fill="#6b6488" d="M0 24h12v20H0zM52 24h12v20H52z"/>
+  <path fill="#1a0d14" d="M20 26h8v14h-8zM36 26h8v14h-8zM28 44h8v4h-8z"/>
+  <path fill="#fff" d="M20 26h4v4h-4zM36 26h4v4h-4z"/>
+  <path fill="#ff8a86" d="M14 42h8v4h-8zM42 42h8v4h-8z"/>
+</svg>
