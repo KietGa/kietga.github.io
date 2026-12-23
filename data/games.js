@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "card-spire", title: "Card Spire",
+    desc: "Climb a dark spire one card at a time. Pick the Warrior, Ranger or Arcanist, build your deck as you go, and survive three acts alone or with up to three friends online. There are 163 cards to discover.",
+    genres: ["Cards & Board", "Roguelike"], modes: ["Singleplayer", "Multiplayer", "Online", "Co-op"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
+    badge: "online", featured: false,
+    images: ["img/cardspire/cover.jpg", "img/cardspire/arcanist.jpg", "img/cardspire/ranger.jpg", "img/cardspire/coop.jpg", "img/cardspire/map.jpg", "img/cardspire/reward.jpg", "img/cardspire/shop.jpg", "img/cardspire/menu.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/card-sprie",
+      apk: "download/Card Spire.apk",
+    },
+  },
+  {
     id: "dragon-clash", title: "Dragon Clash",
     desc: "Hatch eggs, raise fire and earth dragons, and fuse them into stronger ones. Then send your team into the arena and see how many waves they can survive.",
     genres: ["Casual", "Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
