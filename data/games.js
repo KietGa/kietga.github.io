@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "dead-signal-last-exit", title: "Dead Signal: Last Exit",
+    desc: "Lead a squad of four survivors through a flooded city overrun by the infected. Fight from one safe house to the next, keep your AI teammates alive, and reach the last way out before the district is sealed.",
+    genres: ["Shooter", "Horror", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-24", updated: "2026-12-24",
+    badge: "", featured: false,
+    images: ["img/deadsignal/cover.jpg", "img/deadsignal/squad.jpg", "img/deadsignal/market-street.jpg", "img/deadsignal/explosive-barrel.jpg", "img/deadsignal/safe-house.jpg", "img/deadsignal/canal-bridge.jpg", "img/deadsignal/final-defense.jpg", "img/deadsignal/phone-controls.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/dead-signal-last-exit",
+      apk: "download/Dead Signal Last Exit.apk",
+    },
+  },
+  {
     id: "pet-hunting", title: "Pet Hunting",
     desc: "Hatch eggs, build a team of cute pets, and send them to smash crates and chests for coins. Unlock new areas from a cherry blossom forest to Atlantis, and ride a hoverboard to get around faster.",
     genres: ["Casual", "Adventure"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
@@ -40,7 +52,7 @@ window.KIGA_GAMES = [
     id: "card-spire", title: "Card Spire",
     desc: "Climb a dark spire one card at a time. Pick the Warrior, Ranger or Arcanist, build your deck as you go, and survive three acts alone or with up to three friends online. There are 163 cards to discover.",
     genres: ["Cards & Board", "Roguelike"], modes: ["Singleplayer", "Multiplayer", "Online", "Co-op"], platforms: ["PC", "Android"],
-    version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
+    version: "1.0.0", released: "2026-12-23", updated: "2026-12-24",
     badge: "online", featured: 3,
     images: ["img/cardspire/cover.jpg", "img/cardspire/arcanist.jpg", "img/cardspire/ranger.jpg", "img/cardspire/coop.jpg", "img/cardspire/map.jpg", "img/cardspire/reward.jpg", "img/cardspire/shop.jpg", "img/cardspire/menu.jpg"],
     links: {
