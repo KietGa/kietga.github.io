@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "pet-hunting", title: "Pet Hunting",
+    desc: "Hatch eggs, build a team of cute pets, and send them to smash crates and chests for coins. Unlock new areas from a cherry blossom forest to Atlantis, and ride a hoverboard to get around faster.",
+    genres: ["Casual", "Adventure"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-24", updated: "2026-12-24",
+    badge: "", featured: false,
+    images: ["img/pethunting/cover.jpg", "img/pethunting/forest.jpg", "img/pethunting/hatch.jpg", "img/pethunting/cherry-blossom.jpg", "img/pethunting/atlantis.jpg", "img/pethunting/crystal-caverns.jpg", "img/pethunting/hoverboard.jpg", "img/pethunting/skins.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/pet-hunting",
+      apk: "download/Pet Hunting.apk",
+    },
+  },
+  {
     id: "starfall-reverie", title: "Starfall Reverie",
     desc: "Defend a floating dream city from endless waves of strange creatures. Build up your weapons, fuse matching pairs into powerful Duets, and last long enough to face the boss, The Bellwether.",
     genres: ["Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
