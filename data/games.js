@@ -5,7 +5,7 @@ window.KIGA_GAMES = [
     desc: "Lead a squad of four survivors through a flooded city overrun by the infected. Fight from one safe house to the next, keep your AI teammates alive, and reach the last way out before the district is sealed.",
     genres: ["Shooter", "Horror", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
     version: "1.0.0", released: "2026-12-24", updated: "2026-12-24",
-    badge: "", featured: false,
+    badge: "", featured: 4,
     images: ["img/deadsignal/cover.jpg", "img/deadsignal/squad.jpg", "img/deadsignal/market-street.jpg", "img/deadsignal/explosive-barrel.jpg", "img/deadsignal/safe-house.jpg", "img/deadsignal/canal-bridge.jpg", "img/deadsignal/final-defense.jpg", "img/deadsignal/phone-controls.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/dead-signal-last-exit",
@@ -29,7 +29,7 @@ window.KIGA_GAMES = [
     desc: "Defend a floating dream city from endless waves of strange creatures. Build up your weapons, fuse matching pairs into powerful Duets, and last long enough to face the boss, The Bellwether.",
     genres: ["Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
     version: "0.1.0", released: "2026-12-24", updated: "2026-12-24",
-    badge: "", featured: false,
+    badge: "", featured: 3,
     images: ["img/starfall/cover.jpg", "img/starfall/boss.jpg", "img/starfall/starfall-pulse.jpg", "img/starfall/thermal-bloom.jpg", "img/starfall/duet-fusion.jpg", "img/starfall/level-up.jpg", "img/starfall/touch.jpg", "img/starfall/title.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/starfall-reverie",
@@ -41,7 +41,7 @@ window.KIGA_GAMES = [
     desc: "Land on a hostile alien world, shoot your way through growing swarms, and stack items into a build that can take down three giant guardians. The longer you stay, the harder the planet fights back.",
     genres: ["Shooter", "Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
     version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
-    badge: "", featured: 2,
+    badge: "", featured: false,
     images: ["img/voidbreak/cover.jpg", "img/voidbreak/glasswood.jpg", "img/voidbreak/prism-hunter.jpg", "img/voidbreak/furnace.jpg", "img/voidbreak/forge-titan.jpg", "img/voidbreak/characters.jpg", "img/voidbreak/mobile.jpg", "img/voidbreak/menu.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/voidbreak-exodus",
@@ -53,7 +53,7 @@ window.KIGA_GAMES = [
     desc: "Climb a dark spire one card at a time. Pick the Warrior, Ranger or Arcanist, build your deck as you go, and survive three acts alone or with up to three friends online. There are 163 cards to discover.",
     genres: ["Cards & Board", "Roguelike"], modes: ["Singleplayer", "Multiplayer", "Online", "Co-op"], platforms: ["PC", "Android"],
     version: "1.0.0", released: "2026-12-23", updated: "2026-12-24",
-    badge: "online", featured: 3,
+    badge: "online", featured: 2,
     images: ["img/cardspire/cover.jpg", "img/cardspire/arcanist.jpg", "img/cardspire/ranger.jpg", "img/cardspire/coop.jpg", "img/cardspire/map.jpg", "img/cardspire/reward.jpg", "img/cardspire/shop.jpg", "img/cardspire/menu.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/card-sprie",
@@ -65,7 +65,7 @@ window.KIGA_GAMES = [
     desc: "Hatch eggs, raise fire and earth dragons, and fuse them into stronger ones. Then send your team into the arena and see how many waves they can survive.",
     genres: ["Casual", "Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
     version: "1.0.0", released: "2026-12-23", updated: "2026-12-23",
-    badge: "", featured: 4,
+    badge: "", featured: 5,
     images: ["img/dragonclash/cover.jpg", "img/dragonclash/battle.jpg", "img/dragonclash/home.jpg", "img/dragonclash/team.jpg", "img/dragonclash/index.jpg", "img/dragonclash/skins.jpg"],
     links: {
       download: "https://kiga-studio.itch.io/dragon-clash",
@@ -77,7 +77,7 @@ window.KIGA_GAMES = [
     desc: "Pick a dog and bark into your microphone to overpower your opponent. The louder and faster you bark, the harder you hit.",
     genres: ["Casual", "Fighting"], modes: [], platforms: ["Android"],
     version: "", released: "2026-08-02", updated: "",
-    badge: "hot", featured: 5, publisher: "Amobear VN Game Global", note: "Contains ads and in-app purchases.",
+    badge: "hot", featured: 6, publisher: "Amobear VN Game Global", note: "Contains ads and in-app purchases.",
     images: ["img/dogbattle/dog.png"],
     links: {
       googlePlay: "https://play.google.com/store/apps/details?id=com.dogbattle.barkgame&hl=en",
@@ -576,7 +576,7 @@ window.KIGA_GAMES = [
     desc: "The masterpiece of winter 2024.",
     genres: ["Casual", "Action"], modes: ["Multiplayer"], platforms: ["PC"],
     version: "2.0", released: "2024-12-30", updated: "2024-12-30",
-    badge: "hot", featured: 6,
+    badge: "hot", featured: false,
     images: [
       "img/kitchenchaos/Screenshot 09-06-2024 232324.jpg",
       "img/kitchenchaos/Screenshot 09-09-2024 075353.jpg",
