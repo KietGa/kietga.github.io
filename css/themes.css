@@ -41,8 +41,9 @@
 .gift-bit { position: fixed; z-index: 16; width: 8px; height: 8px; pointer-events: none; }
 
 /* Kiko's hat */
-.kiko-body .hat { display: none; }
-[data-theme=christmas] .kiko-body .hat { display: inline; }
+.hat { display: none; }
+.art-run svg { overflow: visible; }
+[data-theme=christmas] .hat { display: inline; }
 [data-theme=christmas] .kiko-bubble:not(.below) { bottom: 90px; }
 
 /* The switch in the header */

@@ -97,6 +97,8 @@
     canvas.classList.add('wide');
     const sprite = new Image();
     sprite.src = 'data:image/svg+xml,' + encodeURIComponent(kiko.art(false));
+    const hat = new Image();
+    hat.src = 'data:image/svg+xml,' + encodeURIComponent(kiko.hat);
     const GROUND = 250;
     const X = 70;
     let s;
@@ -212,6 +214,7 @@
       ctx.fillRect(X - 14, s.y - 14 - Math.max(0, lift), 8, 14);
       ctx.fillRect(X + 6, s.y - 14 - Math.max(0, -lift), 8, 14);
       if (sprite.complete) ctx.drawImage(sprite, X - 29, s.y - 54, 58, 54);
+      if (hat.complete && window.KIGA_THEME.is('christmas')) ctx.drawImage(hat, X - 29, s.y - 72, 58, 25);
       ctx.fillStyle = '#fff';
       ctx.font = '800 22px Nunito, sans-serif';
       ctx.textAlign = 'left';
@@ -529,7 +532,7 @@
   /* The page */
   const covers = games.filter((g) => g.featured).concat(games).slice(0, 5);
   const list = {
-    run: { title: 'Kiko Run', text: 'Jump the spikes, grab the stars.', how: 'Press Space or tap to jump. Hold for a higher jump.', tint: '#ff7a5c', play: run, best: () => load('run', 0) && `Best ${load('run', 0)}`, art: `<span class="art-run">${kiko.art()}<i></i><i></i></span>` },
+    run: { title: 'Kiko Run', text: 'Jump the spikes, grab the stars.', how: 'Press Space or tap to jump. Hold for a higher jump.', tint: '#ff7a5c', play: run, best: () => load('run', 0) && `Best ${load('run', 0)}`, art: `<span class="art-run">${kiko.art(true, true)}<i></i><i></i></span>` },
     beat: { title: 'Beat Tap', text: 'Tap the falling notes in time.', how: 'Press D, F, J and K, or tap the lanes.', tint: '#c06bff', play: beat, best: () => load('beat', 0) && `Best ${load('beat', 0)}%`, art: '<span class="art-beat"><i></i><i></i><i></i><i></i></span>' },
     packs: { title: 'Card Packs', text: `Open packs and collect all ${games.length} games.`, how: 'Every card is a real game from this website.', tint: '#ffc53d', play: packs, best: () => load('cards', []).length && `${load('cards', []).length} of ${games.length}`, art: `<span class="art-packs">${covers.slice(0, 3).map((g) => `<img src="${src(thumb(g))}" alt="">`).join('')}</span>` },
     guess: { title: 'Guess the Game', text: 'Name the game from a close-up.', how: 'Ten questions, twelve seconds each.', tint: '#3fdcc9', play: guess, best: () => load('guess', 0) && `Best ${load('guess', 0)}`, art: `<span class="art-guess"><img src="${src(thumb(covers[4]))}" alt=""><b>?</b></span>` },

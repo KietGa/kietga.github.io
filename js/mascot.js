@@ -3,8 +3,11 @@
 (function () {
   const NAME = 'Kiko';
   const px = (x, y, w, h, fill, extra = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" ${extra}/>`;
+  // The Santa hat of the Christmas theme. css/themes.css shows and hides it.
+  const hatPixels = `${px(17, -8, 30, 8, '#d3202c')}${px(21, -14, 24, 6, '#d3202c')}${px(27, -19, 18, 5, '#d3202c')}${px(41, -17, 10, 6, '#d3202c')}${px(47, -12, 7, 7, '#d3202c')}${px(17, -3, 30, 3, '#a5141f')}${px(41, -11, 4, 8, '#a5141f')}${px(47, -6, 10, 9, '#fff')}${px(13, 0, 38, 7, '#fff')}${px(13, 5, 38, 2, '#cdd8ee')}`;
+  const hat = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -20 64 28" width="64" height="28" shape-rendering="crispEdges">${hatPixels}</svg>`;
   // legs: false leaves them out, for the runner game, which draws its own.
-  const art = (legs = true) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 60" width="64" height="60" shape-rendering="crispEdges" aria-hidden="true">
+  const art = (legs = true, withHat = false) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 60" width="64" height="60" shape-rendering="crispEdges" aria-hidden="true">
     ${legs ? `<g class="leg">${px(17, 46, 9, 14, '#a81a20')}</g><g class="leg two">${px(38, 46, 9, 14, '#a81a20')}</g>` : ''}
     ${px(30, 0, 4, 6, '#ee3a35')}${px(34, 0, 5, 3, '#ee3a35')}
     ${px(10, 8, 44, 40, '#ee3a35')}${px(10, 43, 44, 5, '#c9252b')}
@@ -13,10 +16,9 @@
     <g class="arm">${px(3, 38, 8, 6, '#ee3a35')}</g><g class="arm two">${px(53, 38, 8, 6, '#ee3a35')}</g>
     <g class="eyes">${px(21, 21, 6, 10, '#1a0d14')}${px(37, 21, 6, 10, '#1a0d14')}${px(21, 21, 3, 3, '#fff')}${px(37, 21, 3, 3, '#fff')}</g>
     ${px(15, 33, 6, 3, '#ff8a86')}${px(43, 33, 6, 3, '#ff8a86')}${px(29, 33, 6, 3, '#1a0d14')}
+    ${withHat ? `<g class="hat">${hatPixels}</g>` : ''}
   </svg>`;
-  window.KIKO = { name: NAME, art };
-  // Worn with the Christmas theme. css/themes.css shows and hides it.
-  const hat = `<g class="hat">${px(17, -8, 30, 8, '#d3202c')}${px(21, -14, 24, 6, '#d3202c')}${px(27, -19, 18, 5, '#d3202c')}${px(41, -17, 10, 6, '#d3202c')}${px(47, -12, 7, 7, '#d3202c')}${px(17, -3, 30, 3, '#a5141f')}${px(41, -11, 4, 8, '#a5141f')}${px(47, -6, 10, 9, '#fff')}${px(13, 0, 38, 7, '#fff')}${px(13, 5, 38, 2, '#cdd8ee')}</g>`;
+  window.KIKO = { name: NAME, art, hat };
 
   // Storage can be blocked, for example in private windows.
   const read = (store, key) => { try { return window[store].getItem(key); } catch { return null; } };
@@ -44,7 +46,7 @@
   const root = document.createElement('div');
   root.className = 'kiko';
   root.innerHTML = `<div class="kiko-bubble" hidden><p role="status"></p><div><button type="button" data-do="random">Random game</button><button type="button" data-do="hide">Hide me</button></div></div>
-    <button type="button" class="kiko-body" aria-label="${NAME} the mascot. Press to talk">${art().replace('</svg>', `${hat}</svg>`)}</button>`;
+    <button type="button" class="kiko-body" aria-label="${NAME} the mascot. Press to talk">${art(true, true)}</button>`;
   document.body.append(root);
   const body = root.querySelector('.kiko-body');
   const bubble = root.querySelector('.kiko-bubble');
