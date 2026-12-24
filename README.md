@@ -70,3 +70,7 @@ The game now appears in New releases, Browse, search and its genre, and has its 
 To test that every download link still opens, run `node tools/check-games.mjs --links`.
 
 If you replace a cover, run the cover script again with `-Force` at the end.
+
+## Themes
+
+The snowflake button in the header switches the Christmas theme on and off. It also turns itself on from 1 December to 6 January. The dates are at the top of `js/theme.js`, the colours are in `css/themes.css`, and the pictures are in `img/christmas/`.

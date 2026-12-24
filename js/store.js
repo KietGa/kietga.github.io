@@ -31,6 +31,7 @@
     online: svg('<path d="M4 10a12 12 0 0 1 16 0M7.500 14a7 7 0 0 1 9 0"/><circle cx="12" cy="18" r="1" fill="currentColor"/>'),
     star: svg('<path d="m12 2 2.700 6.800L22 9.500l-5.600 4.600L18.200 21 12 17.200 5.800 21l1.800-6.900L2 9.500l7.300-.7z"/>', true),
     friends: svg('<circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500c2.200.8 3.500 2.600 3.500 5.500"/>'),
+    snowflake: svg('<path d="M12 2v20M3.300 7l17.400 10M20.700 7 3.300 17M9.500 3.500 12 6l2.500-2.500M9.500 20.500 12 18l2.500 2.500M3 10.500l3.400-.9-.9-3.400M21 13.500l-3.400.9.900 3.400M21 10.500l-3.400-.9.900-3.400M3 13.500l3.400.9-.9 3.400"/>'),
     grid: svg('<rect x="3" y="3" width="7.500" height="7.500" rx="2"/><rect x="13.500" y="3" width="7.500" height="7.500" rx="2"/><rect x="3" y="13.500" width="7.500" height="7.500" rx="2"/><rect x="13.500" y="13.500" width="7.500" height="7.500" rx="2"/>'),
   };
   const badges = { hot: 'Hot', updated: 'Updated', online: 'Online' };
@@ -109,6 +110,7 @@
         <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="42" height="42">Kiga Games</a>
         <nav class="site-nav" aria-label="Main">${link('index.html', 'Home', 'home')}${link('browse.html', 'Browse', 'browse')}${link('fun.html', 'Fun', 'fun')}${link('about.html', 'About', 'about')}</nav>
         <form class="search" action="browse.html" role="search">${icons.search}<input type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off"></form>
+        <button type="button" class="theme-switch" aria-label="Christmas theme" title="Christmas theme">${icons.snowflake}</button>
       </div>`;
     $('#footer').innerHTML = `<div class="wrap"><span>© ${new Date().getFullYear()} Kiga Studio</span>
       <nav aria-label="Social links">
@@ -193,8 +195,8 @@
 
   function home() {
     const on = (p) => games.filter((g) => g.platforms.includes(p));
-    $('#main').innerHTML = `<div class="wrap"><h1 class="site-banner"><picture><source media="(max-width: 700px)" srcset="img/banner-small.webp" width="800" height="310">
-      <img src="img/banner.webp" width="1920" height="360" alt="Kiga Games: free games for PC, browser and Android" fetchpriority="high"></picture></h1>
+    $('#main').innerHTML = `<div class="wrap"><h1 class="site-banner"><picture><source media="(max-width: 700px)" srcset="${KIGA_THEME.banner(true)}" width="800" height="310">
+      <img src="${KIGA_THEME.banner()}" width="1920" height="360" alt="Kiga Games: free games for PC, browser and Android" fetchpriority="high"></picture></h1>
       ${hero(games.filter((g) => g.featured).sort((a, b) => a.featured - b.featured))}
       ${shelf('New releases', games.slice(0, 12), 'star', '#ffc53d', 'browse.html')}
       ${shelf('Play in your browser', on('Browser').slice(0, 12), 'Browser', 'var(--browser)', 'browse.html?platform=Browser')}

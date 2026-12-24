@@ -15,6 +15,8 @@
     ${px(15, 33, 6, 3, '#ff8a86')}${px(43, 33, 6, 3, '#ff8a86')}${px(29, 33, 6, 3, '#1a0d14')}
   </svg>`;
   window.KIKO = { name: NAME, art };
+  // Worn with the Christmas theme. css/themes.css shows and hides it.
+  const hat = `<g class="hat">${px(17, -8, 30, 8, '#d3202c')}${px(21, -14, 24, 6, '#d3202c')}${px(27, -19, 18, 5, '#d3202c')}${px(41, -17, 10, 6, '#d3202c')}${px(47, -12, 7, 7, '#d3202c')}${px(17, -3, 30, 3, '#a5141f')}${px(41, -11, 4, 8, '#a5141f')}${px(47, -6, 10, 9, '#fff')}${px(13, 0, 38, 7, '#fff')}${px(13, 5, 38, 2, '#cdd8ee')}</g>`;
 
   // Storage can be blocked, for example in private windows.
   const read = (store, key) => { try { return window[store].getItem(key); } catch { return null; } };
@@ -35,11 +37,14 @@
       fun: ['Pick me! Pick Kiko Run!', 'I am great at jumping.'],
     }[page] || []),
   ];
+  const festive = () => window.KIGA_THEME?.is('christmas');
+  const greeting = new Date().getMonth() === 0 ? 'Happy New Year!' : 'Merry Christmas!';
+  const festiveLines = [greeting, 'Do you like my hat?', 'Snow! In a website!', 'I hid a present somewhere. Look all the way down.', 'Free games are the best presents.', "I can't feel my headphones."];
 
   const root = document.createElement('div');
   root.className = 'kiko';
   root.innerHTML = `<div class="kiko-bubble" hidden><p role="status"></p><div><button type="button" data-do="random">Random game</button><button type="button" data-do="hide">Hide me</button></div></div>
-    <button type="button" class="kiko-body" aria-label="${NAME} the mascot. Press to talk">${art()}</button>`;
+    <button type="button" class="kiko-body" aria-label="${NAME} the mascot. Press to talk">${art().replace('</svg>', `${hat}</svg>`)}</button>`;
   document.body.append(root);
   const body = root.querySelector('.kiko-body');
   const bubble = root.querySelector('.kiko-bubble');
@@ -232,7 +237,7 @@
   body.addEventListener('click', () => {
     // Letting go after a drag also counts as a click.
     if (body.dataset.dragged) { delete body.dataset.dragged; return; }
-    const line = pick(lines.filter((l) => l !== lastLine));
+    const line = pick([...(festive() ? festiveLines : []), ...lines].filter((l) => l !== lastLine));
     lastLine = line;
     if (!calm && mode !== 'air') {
       if (perch) { body.classList.remove('pop'); void body.offsetWidth; body.classList.add('pop'); } else fall(0, -480);
@@ -274,6 +279,12 @@
     if (what === 'random' && games.length) location.href = `game.html?id=${encodeURIComponent(pick(games).id)}`;
     if (what === 'hide') { setWanted(false); toggle.focus({ preventScroll: true }); }
   });
+  document.addEventListener('kiga:theme', () => { if (!root.hidden && festive()) say(greeting); });
+  window.KIKO.cheer = () => {
+    if (root.hidden) return;
+    if (!calm && mode !== 'drag') fall(0, -720);
+    say(pick(['A present! Is it a free game? It is a free game!', 'You found it! Pick a game, any game.', 'For me? Thank you! Here, have a game.']), true);
+  };
   // A game on the Fun page needs the whole screen, so Kiko steps aside.
   document.addEventListener('kiga:playing', (e) => { show(wanted && !e.detail); toggle.hidden = e.detail; });
   document.addEventListener('click', (e) => { if (e.target.closest('.actions .btn') && !root.hidden) say('Have fun!'); });
@@ -281,6 +292,6 @@
   show(wanted);
   if (wanted && !read('sessionStorage', 'kiko-met')) {
     save('sessionStorage', 'kiko-met', '1');
-    setTimeout(() => { if (!root.hidden && bubble.hidden) say(`Hi, I'm ${NAME}! Click me.`); }, 1800);
+    setTimeout(() => { if (!root.hidden && bubble.hidden) say(festive() ? `${greeting} I'm ${NAME}. Click me.` : `Hi, I'm ${NAME}! Click me.`); }, 1800);
   }
 })();
