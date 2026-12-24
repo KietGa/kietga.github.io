@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "starfall-reverie", title: "Starfall Reverie",
+    desc: "Defend a floating dream city from endless waves of strange creatures. Build up your weapons, fuse matching pairs into powerful Duets, and last long enough to face the boss, The Bellwether.",
+    genres: ["Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "0.1.0", released: "2026-12-24", updated: "2026-12-24",
+    badge: "", featured: false,
+    images: ["img/starfall/cover.jpg", "img/starfall/boss.jpg", "img/starfall/starfall-pulse.jpg", "img/starfall/thermal-bloom.jpg", "img/starfall/duet-fusion.jpg", "img/starfall/level-up.jpg", "img/starfall/touch.jpg", "img/starfall/title.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/starfall-reverie",
+      apk: "download/Starfall Reverie.apk",
+    },
+  },
+  {
     id: "voidbreak-exodus", title: "Voidbreak: Exodus",
     desc: "Land on a hostile alien world, shoot your way through growing swarms, and stack items into a build that can take down three giant guardians. The longer you stay, the harder the planet fights back.",
     genres: ["Shooter", "Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
