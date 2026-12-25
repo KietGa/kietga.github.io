@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "last-signal", title: "Last Signal",
+    desc: "Trapped in an abandoned underground radio station, you face the Operator across a table. Each signal is either live or a harmless echo. Work out the odds, use strange devices to change them, and win three rounds to get out.",
+    genres: ["Horror", "Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-25", updated: "2026-12-25",
+    badge: "", featured: false,
+    images: ["img/lastsignal/cover.jpg", "img/lastsignal/operator-hit.jpg", "img/lastsignal/circuit-breaker.jpg", "img/lastsignal/spectral-scope.jpg", "img/lastsignal/grounding-clip.jpg", "img/lastsignal/salvage-magnet.jpg", "img/lastsignal/you-are-hit.jpg", "img/lastsignal/menu.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/last-signal",
+      apk: "download/Last Signal.apk",
+    },
+  },
+  {
     id: "challenge-door", title: "Challenge Door",
     desc: "Every door is a dare, and the audience is watching. Shoot your way through three floors of a deadly game show, win over the crowd, spend your cash on upgrades, and beat the star of the show, The Headliner.",
     genres: ["Shooter", "Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
