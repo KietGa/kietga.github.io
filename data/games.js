@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "challenge-door", title: "Challenge Door",
+    desc: "Every door is a dare, and the audience is watching. Shoot your way through three floors of a deadly game show, win over the crowd, spend your cash on upgrades, and beat the star of the show, The Headliner.",
+    genres: ["Shooter", "Roguelike", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-25", updated: "2026-12-25",
+    badge: "", featured: false,
+    images: ["img/challengedoor/cover.jpg", "img/challengedoor/boss.jpg", "img/challengedoor/boss-slam.jpg", "img/challengedoor/shop.jpg", "img/challengedoor/event-room.jpg", "img/challengedoor/map.jpg", "img/challengedoor/phone-controls.jpg", "img/challengedoor/menu.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/challenge-door",
+      apk: "download/Challenge Door.apk",
+    },
+  },
+  {
     id: "dead-signal-last-exit", title: "Dead Signal: Last Exit",
     desc: "Lead a squad of four survivors through a flooded city overrun by the infected. Fight from one safe house to the next, keep your AI teammates alive, and reach the last way out before the district is sealed.",
     genres: ["Shooter", "Horror", "Action"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
