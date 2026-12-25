@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "emberward", title: "Emberward",
+    desc: "Keep the beacons burning. Place your squad of Wardens on the grid, choose which way they face, and use their skills at the right moment to stop the Hollows from reaching the fire. Play a 10-mission story, recruit new Wardens, and see how long you last in the endless Long Night.",
+    genres: ["Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-25", updated: "2026-12-25",
+    badge: "", featured: false,
+    images: ["img/emberward/cover.jpg", "img/emberward/boss.jpg", "img/emberward/slam-warning.jpg", "img/emberward/placing.jpg", "img/emberward/squad.jpg", "img/emberward/signal-fire.jpg", "img/emberward/story.jpg", "img/emberward/menu.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/emberward",
+      apk: "download/Emberward.apk",
+    },
+  },
+  {
     id: "last-signal", title: "Last Signal",
     desc: "Trapped in an abandoned underground radio station, you face the Operator across a table. Each signal is either live or a harmless echo. Work out the odds, use strange devices to change them, and win three rounds to get out.",
     genres: ["Horror", "Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
