@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "hollow-archive", title: "Hollow Archive",
+    desc: "You work the night shift in an underground archive, and something in there is hunting you. Run through the maze, collect every record tag, and get back to the exit before it catches you. Each of the three levels has its own monster, and your scan shows the way but tells it where you are.",
+    genres: ["Horror", "Arcade"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-26", updated: "2026-12-26",
+    badge: "", featured: false,
+    images: ["img/hollowarchive/cover.jpg", "img/hollowarchive/redactor.jpg", "img/hollowarchive/caught.jpg", "img/hollowarchive/stamper.jpg", "img/hollowarchive/blue-registry.jpg", "img/hollowarchive/flood-channel.jpg", "img/hollowarchive/hunter-scan.jpg", "img/hollowarchive/hall.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/hollow-archive",
+      apk: "download/Hollow Archive.apk",
+    },
+  },
+  {
     id: "emberward", title: "Emberward",
     desc: "Keep the beacons burning. Place your squad of Wardens on the grid, choose which way they face, and use their skills at the right moment to stop the Hollows from reaching the fire. Play a 10-mission story, recruit new Wardens, and see how long you last in the endless Long Night.",
     genres: ["Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
