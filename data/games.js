@@ -28,7 +28,7 @@ window.KIGA_GAMES = [
     id: "emberward", title: "Emberward",
     desc: "Keep the beacons burning. Place your squad of Wardens on the grid, choose which way they face, and use their skills at the right moment to stop the Hollows from reaching the fire. Play a 10-mission story, recruit new Wardens, and see how long you last in the endless Long Night.",
     genres: ["Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
-    version: "1.0.0", released: "2026-12-25", updated: "2026-12-25",
+    version: "1.1.0", released: "2026-12-25", updated: "2026-12-29",
     badge: "", featured: false,
     images: ["img/emberward/cover.jpg", "img/emberward/boss.jpg", "img/emberward/slam-warning.jpg", "img/emberward/placing.jpg", "img/emberward/squad.jpg", "img/emberward/signal-fire.jpg", "img/emberward/story.jpg", "img/emberward/menu.jpg"],
     links: {
