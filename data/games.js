@@ -1,6 +1,17 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "wick-and-whistle", title: "Wick & Whistle",
+    desc: "A little lantern courier walks into a midnight carnival to win back three stolen melodies. Run, jump, dash and shoot your way through three big boss fights, learn their tricks, and catch glowing shots with a well-timed counter. Three difficulties, from a gentle story to a real challenge.",
+    genres: ["Action", "Platformer", "Shooter"], modes: ["Singleplayer"], platforms: ["PC"],
+    version: "1.0.0", released: "2026-12-29", updated: "2026-12-29",
+    badge: "", featured: false,
+    images: ["img/wickwhistle/cover.jpg", "img/wickwhistle/lady-lumen.jpg", "img/wickwhistle/calliope.jpg", "img/wickwhistle/giltjaw-punch.jpg", "img/wickwhistle/lanterns.jpg", "img/wickwhistle/calliope-last-phase.jpg", "img/wickwhistle/rehearsal.jpg", "img/wickwhistle/menu.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/wick-whistle",
+    },
+  },
+  {
     id: "tactical-team", title: "Tactical Team",
     desc: "Give your four heroes their orders, press Ready, and watch the round play out. When an enemy strikes, time your block, dodge or parry. Mix elements to set off reactions, collect and upgrade six heroes, and fight through the campaign, the dungeon and random battles.",
     genres: ["Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
