@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "tactical-team", title: "Tactical Team",
+    desc: "Give your four heroes their orders, press Ready, and watch the round play out. When an enemy strikes, time your block, dodge or parry. Mix elements to set off reactions, collect and upgrade six heroes, and fight through the campaign, the dungeon and random battles.",
+    genres: ["Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-29", updated: "2026-12-29",
+    badge: "", featured: false,
+    images: ["img/tacticalteam/cover.jpg", "img/tacticalteam/orders.jpg", "img/tacticalteam/parry.jpg", "img/tacticalteam/defence-ring.jpg", "img/tacticalteam/sol-ultimate.jpg", "img/tacticalteam/team.jpg", "img/tacticalteam/hero.jpg", "img/tacticalteam/home.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/tactical-team",
+      apk: "download/Tactical Team.apk",
+    },
+  },
+  {
     id: "hollow-archive", title: "Hollow Archive",
     desc: "You work the night shift in an underground archive, and something in there is hunting you. Run through the maze, collect every record tag, and get back to the exit before it catches you. Each of the three levels has its own monster, and your scan shows the way but tells it where you are.",
     genres: ["Horror", "Arcade"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
