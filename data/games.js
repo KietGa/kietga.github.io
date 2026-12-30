@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "no-light-left", title: "No Light Left",
+    desc: "You have one life, a flashlight, and a battery that is running out. Sneak through a hospital, a substation and a chapel, repair three machines in each, and find the way out. Something different hunts you in every level, and a flash of light only stops it for a moment. Best with headphones.",
+    genres: ["Horror"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-30", updated: "2026-12-30",
+    badge: "", featured: false,
+    images: ["img/nolightleft/cover.jpg", "img/nolightleft/mimic.jpg", "img/nolightleft/conductor.jpg", "img/nolightleft/flash.jpg", "img/nolightleft/repair.jpg", "img/nolightleft/dark-path.jpg", "img/nolightleft/chapel.jpg", "img/nolightleft/menu.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/no-light-left",
+      apk: "https://kiga-studio.itch.io/no-light-left-android",
+    },
+  },
+  {
     id: "wick-and-whistle", title: "Wick & Whistle",
     desc: "A little lantern courier walks into a midnight carnival to win back three stolen melodies. Run, jump, dash and shoot your way through three big boss fights, learn their tricks, and catch glowing shots with a well-timed counter. Three difficulties, from a gentle story to a real challenge.",
     genres: ["Action", "Platformer", "Shooter"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
@@ -26,9 +38,9 @@ window.KIGA_GAMES = [
   },
   {
     id: "hollow-archive", title: "Hollow Archive",
-    desc: "You work the night shift in an underground archive, and something in there is hunting you. Run through the maze, collect every record tag, and get back to the exit before it catches you. Each of the three levels has its own monster, and your scan shows the way but tells it where you are.",
+    desc: "You work the night shift in an underground archive, and something in there is hunting you. Run through the maze, collect every record tag, and get back to the exit before it catches you. Each of the four levels has its own monster, and your scan shows the way but tells it where you are.",
     genres: ["Horror", "Arcade"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
-    version: "1.0.0", released: "2026-12-26", updated: "2026-12-26",
+    version: "1.1.0", released: "2026-12-26", updated: "2026-12-30",
     badge: "", featured: false,
     images: ["img/hollowarchive/cover.jpg", "img/hollowarchive/redactor.jpg", "img/hollowarchive/caught.jpg", "img/hollowarchive/stamper.jpg", "img/hollowarchive/blue-registry.jpg", "img/hollowarchive/flood-channel.jpg", "img/hollowarchive/hunter-scan.jpg", "img/hollowarchive/hall.jpg"],
     links: {
