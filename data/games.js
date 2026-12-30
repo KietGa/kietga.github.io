@@ -26,9 +26,9 @@ window.KIGA_GAMES = [
   },
   {
     id: "tactical-team", title: "Tactical Team",
-    desc: "Give your four heroes their orders, press Ready, and watch the round play out. When an enemy strikes, time your block, dodge or parry. Mix elements to set off reactions, collect and upgrade six heroes, and fight through the campaign, the dungeon and random battles.",
+    desc: "Give your four heroes their orders, press Ready, and watch the round play out. When an enemy strikes, time your block, dodge or parry. Mix elements to set off reactions, collect and upgrade seven heroes, and fight through the campaign, the dungeon and random battles.",
     genres: ["Strategy"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
-    version: "1.0.0", released: "2026-12-29", updated: "2026-12-29",
+    version: "1.1.0", released: "2026-12-29", updated: "2026-12-30",
     badge: "", featured: false,
     images: ["img/tacticalteam/cover.jpg", "img/tacticalteam/orders.jpg", "img/tacticalteam/parry.jpg", "img/tacticalteam/defence-ring.jpg", "img/tacticalteam/sol-ultimate.jpg", "img/tacticalteam/team.jpg", "img/tacticalteam/hero.jpg", "img/tacticalteam/home.jpg"],
     links: {
