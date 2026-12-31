@@ -1,6 +1,18 @@
 // Every game in the store, newest first. See README.md for how to add one.
 window.KIGA_GAMES = [
   {
+    id: "riftblade", title: "Riftblade",
+    desc: "A fast one-on-one fighting game. Pick one of six fighters, take two of their three skills into the match, and chain your hits into combos until your Ultimate is ready. Fight the computer in Arcade, practice in Training, or play against a friend on the same PC.",
+    genres: ["Fighting"], modes: ["Singleplayer", "Multiplayer"], platforms: ["PC", "Android"],
+    version: "1.0.0", released: "2026-12-31", updated: "2026-12-31",
+    badge: "", featured: false,
+    images: ["img/riftblade/cover.jpg", "img/riftblade/brann.jpg", "img/riftblade/orin.jpg", "img/riftblade/kest.jpg", "img/riftblade/ilyra.jpg", "img/riftblade/fighters.jpg", "img/riftblade/skills.jpg", "img/riftblade/phone.jpg"],
+    links: {
+      download: "https://kiga-studio.itch.io/riftblade",
+      apk: "download/Riftblade.apk",
+    },
+  },
+  {
     id: "no-light-left", title: "No Light Left",
     desc: "You have one life, a flashlight, and a battery that is running out. Sneak through a hospital, a substation and a chapel, repair three machines in each, and find the way out. Something different hunts you in every level, and a flash of light only stops it for a moment. Best with headphones.",
     genres: ["Horror"], modes: ["Singleplayer"], platforms: ["PC", "Android"],
