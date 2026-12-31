@@ -32,6 +32,7 @@
     star: svg('<path d="m12 2 2.700 6.800L22 9.500l-5.600 4.600L18.200 21 12 17.200 5.800 21l1.800-6.900L2 9.500l7.300-.7z"/>', true),
     friends: svg('<circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500c2.200.8 3.500 2.600 3.500 5.500"/>'),
     snowflake: svg('<path d="M12 2v20M3.300 7l17.400 10M20.700 7 3.300 17M9.500 3.500 12 6l2.500-2.500M9.500 20.500 12 18l2.500 2.500M3 10.500l3.400-.9-.9-3.400M21 13.500l-3.400.9.900 3.400M21 10.500l-3.400-.9.900-3.400M3 13.500l3.400.9-.9 3.400"/>'),
+    firework: svg('<path d="M12 9V2M12 22v-7M9 12H2M22 12h-7M9.900 9.900 5 5M19 19l-4.900-4.900M14.100 9.900 19 5M5 19l4.900-4.900"/>'),
     grid: svg('<rect x="3" y="3" width="7.500" height="7.500" rx="2"/><rect x="13.500" y="3" width="7.500" height="7.500" rx="2"/><rect x="3" y="13.500" width="7.500" height="7.500" rx="2"/><rect x="13.500" y="13.500" width="7.500" height="7.500" rx="2"/>'),
   };
   const badges = { hot: 'Hot', updated: 'Updated', online: 'Online' };
@@ -110,7 +111,7 @@
         <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="42" height="42">Kiga Games</a>
         <nav class="site-nav" aria-label="Main">${link('index.html', 'Home', 'home')}${link('browse.html', 'Browse', 'browse')}${link('fun.html', 'Fun', 'fun')}${link('about.html', 'About', 'about')}</nav>
         <form class="search" action="browse.html" role="search">${icons.search}<input type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off"></form>
-        <button type="button" class="theme-switch" aria-label="Christmas theme" title="Christmas theme">${icons.snowflake}</button>
+        <button type="button" class="theme-switch" aria-label="${KIGA_THEME.name}" title="${KIGA_THEME.name}">${KIGA_THEME.offered === 'newyear' ? icons.firework : icons.snowflake}</button>
       </div>`;
     $('#footer').innerHTML = `<div class="wrap"><span>© ${new Date().getFullYear()} Kiga Studio</span>
       <nav aria-label="Social links">

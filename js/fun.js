@@ -97,8 +97,11 @@
     canvas.classList.add('wide');
     const sprite = new Image();
     sprite.src = 'data:image/svg+xml,' + encodeURIComponent(kiko.art(false));
-    const hat = new Image();
-    hat.src = 'data:image/svg+xml,' + encodeURIComponent(kiko.hat);
+    const hats = Object.entries(kiko.hats).map(([theme, svg]) => {
+      const image = new Image();
+      image.src = 'data:image/svg+xml,' + encodeURIComponent(svg);
+      return { theme, image };
+    });
     const GROUND = 250;
     const X = 70;
     let s;
@@ -214,7 +217,8 @@
       ctx.fillRect(X - 14, s.y - 14 - Math.max(0, lift), 8, 14);
       ctx.fillRect(X + 6, s.y - 14 - Math.max(0, -lift), 8, 14);
       if (sprite.complete) ctx.drawImage(sprite, X - 29, s.y - 54, 58, 54);
-      if (hat.complete && window.KIGA_THEME.is('christmas')) ctx.drawImage(hat, X - 29, s.y - 72, 58, 25);
+      const hat = hats.find(({ theme }) => window.KIGA_THEME.is(theme))?.image;
+      if (hat?.complete) ctx.drawImage(hat, X - 29, s.y - 72, 58, 25);
       ctx.fillStyle = '#fff';
       ctx.font = '800 22px Nunito, sans-serif';
       ctx.textAlign = 'left';

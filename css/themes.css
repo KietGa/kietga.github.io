@@ -16,7 +16,7 @@
     radial-gradient(60% 70% at 8% 0, rgb(70 130 255 / .28), transparent 70%),
     radial-gradient(55% 75% at 95% 5%, rgb(255 196 92 / .15), transparent 70%);
 }
-.snow { position: fixed; z-index: -1; inset: 0; width: 100%; height: 100%; pointer-events: none; image-rendering: pixelated; }
+.theme-sky { position: fixed; z-index: -1; inset: 0; width: 100%; height: 100%; pointer-events: none; image-rendering: pixelated; }
 
 /* A string of lights under the header. The second layer is the same lights, glowing. */
 [data-theme=christmas] .site-header::before, [data-theme=christmas] .site-header::after {
@@ -40,11 +40,53 @@
 .gift.open .lid { transform: translate(-10px, -8px) rotate(-32deg); }
 .gift-bit { position: fixed; z-index: 16; width: 8px; height: 8px; pointer-events: none; }
 
-/* Kiko's hat */
+/* New Year: the city at midnight, with falling stars */
+[data-theme=newyear] {
+  --bg: #0e0922;
+  --panel: #1d1439;
+  --panel-hover: #2d2055;
+  --raised: #40307a;
+  --line: #382963;
+  --text: #fcf8ff;
+  --muted: #bcaee0;
+}
+[data-theme=newyear] body { background-image: url(../img/newyear/pattern.svg); }
+[data-theme=newyear] body::before {
+  background:
+    radial-gradient(60% 70% at 8% 0, rgb(255 95 162 / .22), transparent 70%),
+    radial-gradient(55% 75% at 95% 5%, rgb(255 196 92 / .18), transparent 70%);
+}
+/* Bunting under the header. The second layer is the glints on it. */
+[data-theme=newyear] .site-header::before, [data-theme=newyear] .site-header::after {
+  content: ""; position: absolute; z-index: -1; inset: 100% 0 auto; height: 36px; pointer-events: none; background: url(../img/newyear/flags.svg) 50% 0 repeat-x;
+}
+[data-theme=newyear] .site-header::after { background-image: url(../img/newyear/glints.svg); }
+
+/* The year stands on the ground beside Kiko. js/theme.js fills it in, so the picture never gets old. */
+[data-theme=newyear] .site-banner { position: relative; margin-top: 48px; container-type: inline-size; }
+[data-theme=newyear] .site-banner::after {
+  content: attr(data-year); position: absolute; left: 57.6%; bottom: 10%; font: 400 6cqw/.74 "Dela Gothic One", sans-serif; letter-spacing: .02em; color: #ffd24a; text-shadow: 0 .06em 0 #b3611d, 0 0 .35em rgb(255 170 60 / .6);
+}
+
+[data-theme=newyear] .brand { position: relative; }
+[data-theme=newyear] .brand::before { content: ""; position: absolute; z-index: 1; left: 5px; top: -10px; width: 32px; height: 20px; background: url(../img/newyear/hat.svg) center / contain no-repeat; transition: transform .4s var(--ease); transform-origin: 50% 150%; }
+[data-theme=newyear] .brand:hover::before { transform: rotate(-10deg) scale(1.15); }
+
+/* Rooftops, where Kiko and the rocket stand */
+[data-theme=newyear] .site-footer { position: relative; border-top: 0; background: linear-gradient(#1b1238, #0e0922); }
+[data-theme=newyear] .site-footer::before { content: ""; position: absolute; inset: auto 0 100%; height: 48px; pointer-events: none; background: url(../img/newyear/rooftops.svg) repeat-x; }
+.rocket { position: absolute; left: max(var(--gutter), calc(50% - 560px)); bottom: calc(100% - 2px); width: 44px; height: 56px; padding: 0; border: 0; background: none; cursor: pointer; }
+.rocket svg { display: block; overflow: visible; transition: transform .3s var(--ease); transform-origin: 50% 100%; }
+.rocket:hover svg { transform: rotate(-5deg) scale(1.08); }
+.rocket.lit { z-index: 16; }
+.rocket .flame { visibility: hidden; }
+.rocket.lit .flame { visibility: visible; }
+
+/* Kiko's hats */
 .hat { display: none; }
 .art-run svg { overflow: visible; }
-[data-theme=christmas] .hat { display: inline; }
-[data-theme=christmas] .kiko-bubble:not(.below) { bottom: 90px; }
+[data-theme=christmas] .hat.santa, [data-theme=newyear] .hat.party { display: inline; }
+:is([data-theme=christmas], [data-theme=newyear]) .kiko-bubble:not(.below) { bottom: 90px; }
 
 /* The switch in the header */
 .theme-switch { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: var(--panel-hover); color: var(--muted); cursor: pointer; transition: background .2s, color .2s, transform .25s var(--ease); }
@@ -57,15 +99,20 @@
 @media (max-width: 800px) {
   .site-header .search { order: 3; }
 }
+/* The phone banner is another picture, so the year has another place */
+@media (max-width: 700px) {
+  [data-theme=newyear] .site-banner::after { left: 4.8%; bottom: 13%; font-size: 9cqw; }
+}
 @media (max-width: 560px) {
   .site-nav { order: 2; }
   .theme-switch { order: 1; }
   [data-theme=christmas] .site-banner { margin-top: 34px; }
-  [data-theme=christmas] .kiko-bubble:not(.below) { bottom: 76px; }
+  [data-theme=newyear] .site-banner { margin-top: 40px; }
+  :is([data-theme=christmas], [data-theme=newyear]) .kiko-bubble:not(.below) { bottom: 76px; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  [data-theme=christmas] .site-header::after { animation: lights 2.4s ease-in-out infinite alternate; }
-  .gift:not(.open) { animation: wiggle 6s 3s infinite; }
+  :is([data-theme=christmas], [data-theme=newyear]) .site-header::after { animation: lights 2.4s ease-in-out infinite alternate; }
+  .gift:not(.open), .rocket:not(.lit) svg { animation: wiggle 6s 3s infinite; }
 }
 @keyframes lights { from { opacity: .25; } }
 @keyframes wiggle { 0%, 92%, 100% { rotate: 0deg; } 94%, 98% { rotate: -7deg; } 96% { rotate: 7deg; } }

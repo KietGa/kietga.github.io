@@ -73,4 +73,4 @@ If you replace a cover, run the cover script again with `-Force` at the end.
 
 ## Themes
 
-The snowflake button in the header switches the Christmas theme on and off. It also turns itself on from 1 December to 6 January. The dates are at the top of `js/theme.js`, the colours are in `css/themes.css`, and the pictures are in `img/christmas/`.
+There are two: Christmas (1 to 30 December) and New Year (31 December to 6 January). Each turns itself on between its dates, and the button in the header switches it off and on again. For the rest of the year the button offers Christmas. The dates are at the top of `js/theme.js`, the colours are in `css/themes.css`, and the pictures are in `img/christmas/` and `img/newyear/`. The year on the New Year banner is text, so it is always the right one.
